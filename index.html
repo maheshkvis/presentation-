@@ -6,30 +6,30 @@
 <title>Vaultomi VC Pitch Deck</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --primary: #0F172A;
-    --accent: #3B82F6;
-    --accent2: #8B5CF6;
-    --accent3: #06B6D4;
-    --success: #10B981;
-    --warning: #F59E0B;
-    --danger: #EF4444;
-    --light: #F8FAFC;
-    --gray: #64748B;
-    --dark: #1E293B;
-    --gradient1: linear-gradient(135deg, #3B82F6, #8B5CF6);
-    --gradient2: linear-gradient(135deg, #06B6D4, #3B82F6);
-    --gradient3: linear-gradient(135deg, #8B5CF6, #EC4899);
-    --gradient4: linear-gradient(135deg, #10B981, #06B6D4);
+    --primary: #0B0C10;
+    --accent: #C9A66B;
+    --accent2: #A89F8E;
+    --accent3: #7FB2A9;
+    --success: #6FB892;
+    --warning: #C9A66B;
+    --danger: #C9705F;
+    --light: #F5F2EA;
+    --gray: #8A8F99;
+    --dark: #16181F;
+    --gradient1: linear-gradient(120deg, #F3E2BC 0%, #D9B97F 45%, #B8915A 100%);
+    --gradient2: linear-gradient(120deg, #E9E3D6 0%, #BFB6A4 100%);
+    --gradient3: linear-gradient(120deg, #F3E2BC 0%, #C9A66B 60%, #9C7A4A 100%);
+    --gradient4: linear-gradient(120deg, #CDEBD9 0%, #8FC9A8 100%);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    background: #0a0a0a;
+    background: #0B0C10;
     color: #fff;
     overflow: hidden;
     height: 100vh;
@@ -168,7 +168,7 @@
 
   .stat-card:hover {
     background: rgba(255,255,255,0.07);
-    border-color: rgba(59,130,246,0.3);
+    border-color: rgba(201,166,107,0.3);
     transform: translateY(-2px);
   }
 
@@ -258,12 +258,12 @@
     margin-bottom: 16px;
   }
 
-  .icon-blue { background: rgba(59,130,246,0.15); color: #3B82F6; }
-  .icon-purple { background: rgba(139,92,246,0.15); color: #8B5CF6; }
-  .icon-cyan { background: rgba(6,182,212,0.15); color: #06B6D4; }
-  .icon-green { background: rgba(16,185,129,0.15); color: #10B981; }
-  .icon-orange { background: rgba(245,158,11,0.15); color: #F59E0B; }
-  .icon-red { background: rgba(239,68,68,0.15); color: #EF4444; }
+  .icon-blue { background: rgba(201,166,107,0.15); color: #C9A66B; }
+  .icon-purple { background: rgba(168,159,142,0.15); color: #A89F8E; }
+  .icon-cyan { background: rgba(127,178,169,0.15); color: #7FB2A9; }
+  .icon-green { background: rgba(111,184,146,0.15); color: #6FB892; }
+  .icon-orange { background: rgba(201,166,107,0.15); color: #C9A66B; }
+  .icon-red { background: rgba(201,112,95,0.15); color: #C9705F; }
 
   /* Tables */
   .deck-table {
@@ -276,7 +276,7 @@
   .deck-table th {
     text-align: left;
     padding: 14px 18px;
-    background: rgba(59,130,246,0.1);
+    background: rgba(201,166,107,0.1);
     border-bottom: 1px solid rgba(255,255,255,0.1);
     font-weight: 600;
     font-size: 12px;
@@ -305,11 +305,11 @@
     letter-spacing: 0.5px;
   }
 
-  .tag-blue { background: rgba(59,130,246,0.15); color: #60A5FA; }
-  .tag-green { background: rgba(16,185,129,0.15); color: #34D399; }
-  .tag-purple { background: rgba(139,92,246,0.15); color: #A78BFA; }
-  .tag-orange { background: rgba(245,158,11,0.15); color: #FBBF24; }
-  .tag-red { background: rgba(239,68,68,0.15); color: #F87171; }
+  .tag-blue { background: rgba(201,166,107,0.15); color: #E2C48D; }
+  .tag-green { background: rgba(111,184,146,0.15); color: #9FD3B5; }
+  .tag-purple { background: rgba(168,159,142,0.15); color: #D9D2C3; }
+  .tag-orange { background: rgba(201,166,107,0.15); color: #E2C48D; }
+  .tag-red { background: rgba(201,112,95,0.15); color: #E29A8C; }
 
   /* Bullet list */
   .bullet-list {
@@ -345,26 +345,26 @@
 
   /* Highlight box */
   .highlight-box {
-    background: rgba(59,130,246,0.08);
-    border: 1px solid rgba(59,130,246,0.2);
+    background: rgba(201,166,107,0.08);
+    border: 1px solid rgba(201,166,107,0.2);
     border-radius: 12px;
     padding: 24px;
     margin-top: 24px;
   }
 
   .highlight-box.green {
-    background: rgba(16,185,129,0.08);
-    border-color: rgba(16,185,129,0.2);
+    background: rgba(111,184,146,0.08);
+    border-color: rgba(111,184,146,0.2);
   }
 
   .highlight-box.purple {
-    background: rgba(139,92,246,0.08);
-    border-color: rgba(139,92,246,0.2);
+    background: rgba(168,159,142,0.08);
+    border-color: rgba(168,159,142,0.2);
   }
 
   .highlight-box.orange {
-    background: rgba(245,158,11,0.08);
-    border-color: rgba(245,158,11,0.2);
+    background: rgba(201,166,107,0.08);
+    border-color: rgba(201,166,107,0.2);
   }
 
   /* Timeline */
@@ -398,7 +398,7 @@
     width: 18px; height: 18px;
     border-radius: 50%;
     background: var(--accent);
-    border: 3px solid #0a0a0a;
+    border: 3px solid #0B0C10;
   }
 
   .timeline-item:nth-child(2) .timeline-dot { background: var(--accent2); }
@@ -467,15 +467,15 @@
   }
 
   /* Comparison check/cross */
-  .check { color: #10B981; font-weight: 700; }
-  .cross { color: #EF4444; font-weight: 700; }
+  .check { color: #6FB892; font-weight: 700; }
+  .cross { color: #C9705F; font-weight: 700; }
 
   /* Cover slide bg */
   .cover-bg {
     position: absolute;
     top: 0; left: 0; right: 0; bottom: 0;
-    background: radial-gradient(ellipse at 70% 20%, rgba(59,130,246,0.12) 0%, transparent 60%),
-                radial-gradient(ellipse at 20% 80%, rgba(139,92,246,0.08) 0%, transparent 50%);
+    background: radial-gradient(ellipse at 70% 20%, rgba(201,166,107,0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 20% 80%, rgba(168,159,142,0.08) 0%, transparent 50%);
     z-index: 0;
     pointer-events: none;
   }
@@ -484,8 +484,8 @@
 
   /* India section divider */
   .india-gradient {
-    background: radial-gradient(ellipse at 30% 40%, rgba(245,158,11,0.1) 0%, transparent 60%),
-                radial-gradient(ellipse at 70% 70%, rgba(16,185,129,0.08) 0%, transparent 50%);
+    background: radial-gradient(ellipse at 30% 40%, rgba(201,166,107,0.1) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 70%, rgba(111,184,146,0.08) 0%, transparent 50%);
     z-index: 0;
     pointer-events: none;
   }
@@ -501,8 +501,419 @@
     max-width: 100%;
   }
 
+  /* =========================================================
+     PREMIUM LAYER - private-bank aesthetic
+     Ink background, one champagne-gold accent, serif display
+     ========================================================= */
+  :root {
+    --ink: #0B0C10;
+    --ivory: #F5F2EA;
+    --ivory-2: rgba(245,242,234,0.66);
+    --ivory-3: rgba(245,242,234,0.42);
+    --hair: rgba(245,242,234,0.09);
+    --gold: #D9B97F;
+    --gold-soft: rgba(217,185,127,0.12);
+    --serif: 'Fraunces', 'Georgia', 'Times New Roman', serif;
+  }
+  body {
+    color: var(--ivory);
+    background:
+      radial-gradient(1100px 620px at 88% -8%, rgba(217,185,127,0.085), transparent 62%),
+      radial-gradient(900px 600px at -8% 108%, rgba(127,178,169,0.05), transparent 60%),
+      var(--ink);
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  /* film grain */
+  .deck-container::after {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.5'/></svg>");
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+    pointer-events: none;
+    z-index: 20;
+  }
+
+  .slide { padding: 76px 104px 60px; overflow-x: hidden; }
+  .slide-content { max-width: 1180px; width: 100%; margin: 0 auto; }
+
+  /* Fixed header */
+  .deck-header {
+    position: fixed; top: 0; left: 0; right: 0;
+    height: 64px;
+    padding: 0 104px;
+    display: flex; align-items: center; justify-content: space-between;
+    z-index: 1000;
+    pointer-events: none;
+  }
+  .deck-header::after {
+    content: ''; position: absolute; left: 104px; right: 104px; bottom: 0; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--hair) 15%, var(--hair) 85%, transparent);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-mark {
+    width: 22px; height: 22px; border-radius: 50%;
+    border: 1.5px solid var(--gold);
+    position: relative;
+  }
+  .brand-mark::before {
+    content: ''; position: absolute; inset: 4px; border-radius: 50%;
+    border: 1px solid rgba(217,185,127,0.55);
+  }
+  .brand-mark::after {
+    content: ''; position: absolute; left: 50%; top: 50%;
+    width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%;
+    background: var(--gold);
+  }
+  .brand-name {
+    font-family: var(--serif); font-size: 17px; letter-spacing: 0.02em; color: var(--ivory);
+  }
+  .header-meta {
+    font-size: 10.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--ivory-3);
+  }
+  .header-meta b { color: var(--gold); font-weight: 500; }
+  .watermark { display: none; }
+
+  /* Typography */
+  h1, h2, .slide-title {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -0.018em;
+    color: var(--ivory);
+    font-variation-settings: "opsz" 144;
+  }
+  h3, h4 { font-family: 'Inter', sans-serif; font-weight: 600; letter-spacing: -0.005em; }
+  .slide-title { line-height: 1.08; margin-bottom: 20px; }
+  .slide-subtitle { color: var(--ivory-2); font-weight: 300; }
+  .slide-label {
+    display: inline-flex; align-items: center; gap: 12px;
+    align-self: flex-start;
+    font-size: 11px; font-weight: 500; letter-spacing: 0.28em;
+    color: var(--gold);
+    margin-bottom: 22px;
+  }
+  .slide-label::before {
+    content: ''; width: 28px; height: 1px;
+    background: currentColor; opacity: 0.9;
+  }
+  .section-divider .slide-label { align-self: center; }
+
+  /* Numbers */
+  .stat-number {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    font-variant-numeric: lining-nums;
+    background: var(--gradient1);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .stat-number.purple { background: var(--gradient2); -webkit-background-clip: text; background-clip: text; }
+  .stat-number.cyan   { background: var(--gradient3); -webkit-background-clip: text; background-clip: text; }
+  .stat-number.green  { background: var(--gradient4); -webkit-background-clip: text; background-clip: text; }
+  .stat-label { color: var(--ivory-3); }
+
+  /* Surfaces */
+  .stat-card, .feature-card, .flow-step {
+    background: linear-gradient(180deg, rgba(245,242,234,0.035), rgba(245,242,234,0.012));
+    border: 1px solid var(--hair);
+    border-radius: 14px;
+    box-shadow: 0 30px 60px -40px rgba(0,0,0,0.9);
+    position: relative;
+    transition: transform 0.4s cubic-bezier(.2,.7,.2,1), border-color 0.4s;
+  }
+  .stat-card::before, .feature-card::before {
+    content: ''; position: absolute; top: -1px; left: 20px; right: 20px; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(217,185,127,0.55), transparent);
+    opacity: 0.6; transition: opacity 0.4s;
+  }
+  .stat-card:hover, .feature-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(217,185,127,0.28);
+    background: linear-gradient(180deg, rgba(245,242,234,0.05), rgba(245,242,234,0.015));
+  }
+  .stat-card:hover::before, .feature-card:hover::before { opacity: 1; }
+  .feature-card h3 { color: var(--ivory); }
+  .feature-card p { color: var(--ivory-3); }
+
+  .feature-icon {
+    background: transparent !important;
+    border: 1px solid rgba(217,185,127,0.35);
+    color: var(--gold) !important;
+    width: 42px; height: 42px; border-radius: 50%;
+    font-size: 18px;
+  }
+
+  .highlight-box, .highlight-box.green, .highlight-box.purple, .highlight-box.orange {
+    background: linear-gradient(90deg, rgba(217,185,127,0.07), rgba(217,185,127,0.01));
+    border: 1px solid rgba(217,185,127,0.16);
+    border-left: 2px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+  }
+  .highlight-box.green { background: linear-gradient(90deg, rgba(143,201,168,0.07), rgba(143,201,168,0.01)); border-color: rgba(143,201,168,0.16); border-left-color: #8FC9A8; }
+
+  /* Tags as quiet outlined pills */
+  .tag {
+    background: transparent !important;
+    border: 1px solid rgba(245,242,234,0.16);
+    color: var(--ivory-2) !important;
+    font-weight: 500; letter-spacing: 0.04em;
+  }
+
+  /* Tables */
+  .deck-table { border: 1px solid var(--hair); border-radius: 14px; overflow: hidden; border-collapse: separate; border-spacing: 0; }
+  .deck-table th { background: rgba(217,185,127,0.06); color: var(--gold); font-weight: 500; letter-spacing: 0.18em; font-size: 10.5px; border-bottom: 1px solid var(--hair); }
+  .deck-table td { color: var(--ivory-2); border-bottom: 1px solid rgba(245,242,234,0.05); }
+  .deck-table tr:last-child td { border-bottom: none; }
+  .deck-table td { padding: 10px 18px; }
+  .deck-table th { padding: 12px 18px; }
+  .scroll-content { max-height: calc(100vh - 150px); }
+  .deck-table tr:hover td { background: rgba(217,185,127,0.03); }
+
+  /* Bullets: small gold diamond */
+  .bullet-list li { color: var(--ivory-2); }
+  .bullet-list li::before {
+    width: 6px; height: 6px; border-radius: 1px; transform: rotate(45deg);
+    background: var(--gold) !important; top: 19px;
+  }
+  .bullet-list.green li::before { background: #8FC9A8 !important; }
+  .bullet-list li strong { color: var(--ivory); font-weight: 600; }
+
+  /* Flow + timeline */
+  .flow-step { padding: 18px 22px; }
+  .flow-step h4 { letter-spacing: 0.14em; font-size: 11.5px; }
+  .flow-step p { color: var(--ivory-3); font-size: 12px; line-height: 1.5; }
+  .flow-arrow { color: rgba(217,185,127,0.6); font-size: 16px; }
+  .timeline::before { height: 1px; background: linear-gradient(90deg, var(--gold), rgba(245,242,234,0.08)); top: 25px; }
+  .timeline-dot { width: 12px; height: 12px; top: 19px; border: 2px solid var(--ink); box-shadow: 0 0 0 1px rgba(217,185,127,0.5); }
+  .timeline-title { font-family: var(--serif); font-weight: 400; font-size: 19px; }
+  .timeline-desc { color: var(--ivory-3); }
+
+  /* Background glows - calmer */
+  .cover-bg {
+    background:
+      radial-gradient(ellipse at 78% 18%, rgba(217,185,127,0.10) 0%, transparent 55%),
+      radial-gradient(ellipse at 15% 85%, rgba(127,178,169,0.05) 0%, transparent 50%) !important;
+  }
+  .india-gradient {
+    background: radial-gradient(ellipse at 50% 40%, rgba(217,185,127,0.10) 0%, transparent 60%) !important;
+  }
+
+  /* Navigation */
+  .nav-controls { bottom: 28px; right: 104px; gap: 14px; }
+  .nav-btn {
+    width: 38px; height: 38px; font-size: 14px;
+    border: 1px solid rgba(245,242,234,0.16);
+    background: rgba(11,12,16,0.6);
+    color: var(--ivory-2);
+  }
+  .nav-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); transform: none; }
+  .slide-counter {
+    font-family: var(--serif); font-size: 14px; color: var(--ivory-3);
+    font-variant-numeric: tabular-nums; letter-spacing: 0.06em;
+  }
+  .slide-counter b { color: var(--ivory); font-weight: 400; }
+  .progress-bar { height: 2px; background: linear-gradient(90deg, #B8915A, #F3E2BC); box-shadow: 0 0 12px rgba(217,185,127,0.5); }
+
+  /* Entrance choreography */
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px); filter: blur(4px); }
+    to   { opacity: 1; transform: none; filter: none; }
+  }
+  .slide.active { animation: none; }
+  .slide.active .slide-content > * { animation: rise 0.8s cubic-bezier(.2,.7,.2,1) both; }
+  .slide.active .slide-content > *:nth-child(2) { animation-delay: 0.08s; }
+  .slide.active .slide-content > *:nth-child(3) { animation-delay: 0.16s; }
+  .slide.active .slide-content > *:nth-child(4) { animation-delay: 0.26s; }
+  .slide.active .slide-content > *:nth-child(5) { animation-delay: 0.36s; }
+  .slide.active .slide-content > *:nth-child(n+6) { animation-delay: 0.44s; }
+  @media (prefers-reduced-motion: reduce) {
+    .slide.active .slide-content > * { animation: none; }
+  }
+
+  /* Cover */
+  .cover-eyebrow {
+    display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+    font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--ivory-3);
+    margin-bottom: 40px;
+  }
+  .cover-eyebrow .dot { width: 3px; height: 3px; border-radius: 50%; background: var(--gold); }
+  .cover-title {
+    font-family: var(--serif); font-weight: 300;
+    font-size: 112px; line-height: 0.95; letter-spacing: -0.035em;
+    margin-bottom: 28px;
+  }
+  .cover-title em {
+    font-style: italic; font-weight: 300;
+    background: var(--gradient1);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    padding-right: 0.06em;
+  }
+  .cover-lede {
+    font-family: var(--serif); font-weight: 300;
+    font-size: 30px; line-height: 1.3; letter-spacing: -0.01em;
+    color: var(--ivory); max-width: 880px;
+  }
+  .cover-lede span { color: var(--ivory-3); }
+  .pillars {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    margin-top: 56px; border-top: 1px solid var(--hair);
+  }
+  .pillars div {
+    padding: 18px 20px 0 0;
+    font-size: 12.5px; color: var(--ivory-2); line-height: 1.45;
+  }
+  .pillars div b {
+    display: block; font-family: var(--serif); font-weight: 400; font-size: 13px;
+    color: var(--gold); margin-bottom: 6px; letter-spacing: 0.04em;
+  }
+  .cover-foot {
+    margin-top: 48px; display: flex; gap: 40px; flex-wrap: wrap;
+    font-size: 12px; letter-spacing: 0.08em; color: var(--ivory-3);
+  }
+  .cover-foot strong { color: var(--ivory); font-weight: 500; }
+  .vault-rings {
+    position: absolute; right: -180px; top: 50%; transform: translateY(-50%);
+    width: 760px; height: 760px; border-radius: 50%;
+    border: 1px solid rgba(217,185,127,0.10);
+    pointer-events: none; z-index: 0;
+  }
+  .vault-rings::before, .vault-rings::after {
+    content: ''; position: absolute; border-radius: 50%;
+    border: 1px solid rgba(217,185,127,0.08);
+  }
+  .vault-rings::before { inset: 90px; }
+  .vault-rings::after { inset: 200px; border-color: rgba(217,185,127,0.14); }
+
+  /* Closing */
+  .closing-stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    margin: 56px auto 0; max-width: 980px;
+    border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair);
+  }
+  .closing-stats > div { padding: 26px 16px; text-align: center; }
+  .closing-stats > div + div { border-left: 1px solid var(--hair); }
+
+  .text-gradient {
+    background: var(--gradient1);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .text-pain { color: #E29A8C; font-style: italic; }
+
+  /* One gold family for every highlighted number */
+  .stat-number[style*="linear-gradient"] {
+    background: var(--gradient1) !important;
+    -webkit-background-clip: text !important; background-clip: text !important;
+  }
+  /* Denser lists inside cards */
+  .feature-card .bullet-list li, .highlight-box .bullet-list li { padding: 6px 0 6px 20px; }
+  .feature-card .bullet-list li::before, .highlight-box .bullet-list li::before { top: 13px; }
+
+  @media (max-width: 1200px) {
+    .slide { padding: 72px 56px 60px; }
+    .deck-header { padding: 0 56px; }
+    .deck-header::after { left: 56px; right: 56px; }
+    .nav-controls { right: 56px; }
+    .cover-title { font-size: 84px; }
+    .cover-lede { font-size: 24px; }
+  }
+
+  /* Pain cards */
+  .pain-card {
+    position: relative;
+    background: linear-gradient(180deg, rgba(201,112,95,0.08), rgba(201,112,95,0.015));
+    border: 1px solid rgba(201,112,95,0.18);
+    border-radius: 18px;
+    padding: 24px 24px 22px;
+    overflow: hidden;
+  }
+  .pain-card::after {
+    content: '';
+    position: absolute; top: 0; left: 24px; right: 24px; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(226,154,140,0.6), transparent);
+  }
+  .pain-card .pain-num {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px; font-weight: 600; letter-spacing: 2px;
+    color: rgba(226,154,140,0.8); margin-bottom: 12px;
+  }
+  .pain-card h3 { font-size: 18px; margin-bottom: 10px; }
+  .pain-card p { font-size: 13.5px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+  .pain-card .pain-quote {
+    margin-top: 14px; padding-top: 14px;
+    border-top: 1px dashed rgba(255,255,255,0.1);
+    font-size: 13px; font-style: italic; color: rgba(255,255,255,0.8);
+  }
+
+  /* Big emotional quote */
+  .hero-quote {
+    position: relative;
+    font-family: var(--serif); font-weight: 300 !important;
+    font-size: 22px; line-height: 1.5; font-weight: 500;
+    color: rgba(255,255,255,0.9);
+    padding: 22px 28px 22px 64px;
+    border-radius: 18px;
+    background: linear-gradient(90deg, rgba(168,159,142,0.12), rgba(201,166,107,0.04));
+    border: 1px solid rgba(168,159,142,0.22);
+    margin-top: 22px;
+  }
+  .hero-quote::before {
+    content: '\201C';
+    position: absolute; left: 20px; top: 2px;
+    font-size: 72px; line-height: 1;
+    background: var(--gradient3);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-quote cite {
+    display: block; margin-top: 8px;
+    font-size: 13px; font-style: normal; font-family: 'Inter', sans-serif;
+    color: rgba(255,255,255,0.45); letter-spacing: 0.5px;
+  }
+
+  /* Pain -> Fix rows */
+  .fix-grid { display: grid; gap: 12px; margin-top: 32px; }
+  .fix-head, .fix-row {
+    display: grid;
+    grid-template-columns: 1fr 56px 1.15fr;
+    align-items: stretch;
+  }
+  .fix-head div {
+    font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase;
+    padding: 0 20px;
+  }
+  .fix-pain, .fix-cure {
+    border-radius: 14px; padding: 15px 20px;
+    font-size: 14.5px; line-height: 1.45;
+  }
+  .fix-pain {
+    background: rgba(201,112,95,0.06);
+    border: 1px solid rgba(201,112,95,0.16);
+    color: rgba(255,255,255,0.72);
+  }
+  .fix-pain strong { color: #EDB7AC; font-weight: 600; }
+  .fix-cure {
+    background: linear-gradient(90deg, rgba(111,184,146,0.12), rgba(127,178,169,0.05));
+    border: 1px solid rgba(111,184,146,0.25);
+    color: rgba(255,255,255,0.85);
+  }
+  .fix-cure strong { color: #B9E2CA; font-weight: 600; }
+  .fix-arrow {
+    display: flex; align-items: center; justify-content: center;
+  }
+  .fix-arrow span {
+    width: 34px; height: 34px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--gradient4); color: #04130e; font-weight: 800; font-size: 15px;
+    box-shadow: 0 0 24px rgba(111,184,146,0.35);
+  }
+
   /* Responsive */
   @media (max-width: 1200px) {
+    .fix-pain, .fix-cure { font-size: 13px; padding: 12px 16px; }
+    .hero-quote { font-size: 18px; }
     .slide { padding: 40px 50px; }
     .slide-title { font-size: 38px; }
     .four-col { grid-template-columns: 1fr 1fr; }
@@ -538,7 +949,7 @@
   /* Print */
   @media print {
     .slide { page-break-after: always; visibility: visible !important; opacity: 1 !important; z-index: 5 !important; position: relative; height: auto; min-height: 100vh; }
-    .nav-controls, .progress-bar, .watermark { display: none; }
+    .nav-controls, .progress-bar, .watermark, .deck-header { display: none; }
     body { background: #fff; color: #000; }
   }
 </style>
@@ -547,6 +958,10 @@
 
 <div class="progress-bar" id="progressBar"></div>
 <div class="watermark">VAULTOMI</div>
+<header class="deck-header">
+  <div class="brand"><span class="brand-mark"></span><span class="brand-name">Vaultomi</span></div>
+  <div class="header-meta">Series A &nbsp;&middot;&nbsp; <b>December 2026</b> &nbsp;&middot;&nbsp; Strictly Confidential</div>
+</header>
 
 <div class="deck-container" id="deck">
 
@@ -555,22 +970,28 @@
 <!-- ============================================================ -->
 <div class="slide active" id="slide-1">
   <div class="cover-bg"></div>
+  <div class="vault-rings"></div>
   <div class="slide-content">
-    <div class="slide-label" style="margin-bottom: 24px;">Confidential  Series A Fundraise  April 2026</div>
-    <h1 class="slide-title" style="font-size: 64px; margin-bottom: 20px;">
-      Secure<span style="background: var(--gradient1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Vault</span>
-    </h1>
-    <p class="slide-subtitle" style="font-size: 26px; max-width: 850px; margin-bottom: 40px;">
-      The world's first Posthumous Asset Resolution Platform  ensuring your documents, assets, and wishes reach the right people, at the right time.
-    </p>
-    <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px;">
-      <span class="tag tag-blue" style="font-size: 13px; padding: 8px 18px;">Encrypted Document Vault</span>
-      <span class="tag tag-purple" style="font-size: 13px; padding: 8px 18px;">Video-Verified Nominees</span>
-      <span class="tag tag-green" style="font-size: 13px; padding: 8px 18px;">Life-Status Verification</span>
-      <span class="tag tag-orange" style="font-size: 13px; padding: 8px 18px;">Physical Document Delivery</span>
-      <span class="tag tag-red" style="font-size: 13px; padding: 8px 18px;">Claim Assistance</span>
+    <div class="cover-eyebrow">
+      <span>Investor Presentation</span><span class="dot"></span>
+      <span>Series A</span><span class="dot"></span>
+      <span>December 2026</span>
     </div>
-    <p style="margin-top: 48px; font-size: 14px; color: rgba(255,255,255,0.35);">Raising: $10&ndash;15M Series A &nbsp;|&nbsp; India-First, Global Ambition</p>
+    <h1 class="cover-title">Vault<em>omi</em></h1>
+    <p class="cover-lede">
+      The safe vault that passes your important documents to the people you choose,<br>
+      <span>and helps your family claim what is rightfully theirs.</span>
+    </p>
+    <div class="pillars">
+      <div><b>01</b>Locked document vault</div>
+      <div><b>02</b>Video verified nominees</div>
+      <div><b>03</b>Annual safety checks</div>
+      <div><b>04</b>Claim support</div>
+    </div>
+    <div class="cover-foot">
+      <span>Raising <strong>$10M to $15M Series A</strong></span>
+      <span>Starting in <strong>India</strong>, growing worldwide</span>
+    </div>
   </div>
 </div>
 
@@ -581,23 +1002,23 @@
   <div class="slide-content">
     <div class="slide-label">The Problem</div>
     <h2 class="slide-title">$200 Billion in Assets Sit<br>Unclaimed Worldwide</h2>
-    <p class="slide-subtitle">When people die or become incapacitated, their families are left in the dark  no knowledge of what exists, where documents are, or how to claim what's rightfully theirs.</p>
+    <p class="slide-subtitle">When someone passes away or falls seriously ill, families often do not know what accounts exist, where documents are kept, or how to claim them.</p>
     <div class="stats-row">
       <div class="stat-card">
         <div class="stat-number">$200B+</div>
-        <div class="stat-label">Unclaimed assets globally  dormant bank accounts, insurance, investments, pensions</div>
+        <div class="stat-label">Unclaimed money globally in inactive bank accounts, insurance, investments, and pensions</div>
       </div>
       <div class="stat-card">
         <div class="stat-number purple">76%</div>
-        <div class="stat-label">Of Americans have NO will. In India, 85%+ have no estate plan</div>
+        <div class="stat-label">Of Americans have no will. In India, over 85% have no family asset plan.</div>
       </div>
       <div class="stat-card">
         <div class="stat-number green">$105T</div>
-        <div class="stat-label">The "Great Wealth Transfer"  largest generational wealth event in history (US alone)</div>
+        <div class="stat-label">Largest transfer of family wealth in history, happening now in the US alone</div>
       </div>
       <div class="stat-card">
         <div class="stat-number cyan">16B</div>
-        <div class="stat-label">Credentials exposed globally in 2025. 45% of Americans had personal data compromised</div>
+        <div class="stat-label">Passwords leaked globally in 2025. 45% of Americans had personal data stolen.</div>
       </div>
     </div>
   </div>
@@ -608,9 +1029,9 @@
 <!-- ============================================================ -->
 <div class="slide" id="slide-3">
   <div class="slide-content">
-    <div class="slide-label">Problem Deep Dive</div>
-    <h2 class="slide-title" style="font-size: 40px;">The Unclaimed Assets Crisis  By Country</h2>
-    <p class="slide-subtitle" style="font-size: 17px;">Governments are spending billions trying to return money. But they're treating the symptom, not the cause.</p>
+    <div class="slide-label">Problem Breakdown</div>
+    <h2 class="slide-title" style="font-size: 40px;">Unclaimed Money Around the World</h2>
+    <p class="slide-subtitle" style="font-size: 17px;">Governments spend billions trying to return lost money, but they only step in after it is already lost.</p>
     <table class="deck-table" style="margin-top: 32px;">
       <thead>
         <tr>
@@ -622,167 +1043,245 @@
       <tbody>
         <tr>
           <td><strong style="color:#fff;">United States</strong></td>
-          <td><strong style="color:#60A5FA;">$70B+</strong></td>
-          <td>State-held dormant accounts, uncashed checks, unclaimed insurance. NY alone: $17B</td>
+          <td><strong style="color:#E2C48D;">$70B+</strong></td>
+          <td>Inactive state accounts, uncashed checks, and unclaimed insurance (New York alone: $17B)</td>
         </tr>
         <tr>
           <td><strong style="color:#fff;">United States</strong></td>
-          <td><strong style="color:#60A5FA;">$58B</strong></td>
-          <td>Unclaimed tax and social security benefits</td>
+          <td><strong style="color:#E2C48D;">$58B</strong></td>
+          <td>Unclaimed tax refunds and social security benefits</td>
         </tr>
         <tr>
           <td><strong style="color:#fff;">United Kingdom</strong></td>
-          <td><strong style="color:#A78BFA;">&pound;15B</strong></td>
-          <td>Dormant bank and building society accounts</td>
+          <td><strong style="color:#D9D2C3;">&pound;15B</strong></td>
+          <td>Inactive bank and savings accounts</td>
         </tr>
         <tr>
           <td><strong style="color:#fff;">United Kingdom</strong></td>
-          <td><strong style="color:#A78BFA;">&pound;19.4B</strong></td>
+          <td><strong style="color:#D9D2C3;">&pound;19.4B</strong></td>
           <td>Lost or forgotten pensions</td>
         </tr>
         <tr>
           <td><strong style="color:#fff;">India</strong></td>
-          <td><strong style="color:#FBBF24;">$12.5B</strong></td>
+          <td><strong style="color:#E2C48D;">$12.5B</strong></td>
           <td>INR 1.04 lakh crore across banks, insurance, and mutual funds</td>
         </tr>
         <tr>
           <td><strong style="color:#fff;">Australia</strong></td>
-          <td><strong style="color:#34D399;">AUD 16.2B</strong></td>
-          <td>Lost accounts and unclaimed benefits (5M beneficiaries)</td>
+          <td><strong style="color:#9FD3B5;">AUD 16.2B</strong></td>
+          <td>Lost accounts and unclaimed benefits across 5M people</td>
         </tr>
       </tbody>
     </table>
     <div class="highlight-box" style="margin-top: 24px;">
-      <strong style="color: #60A5FA;">Root Cause:</strong> <span style="color: rgba(255,255,255,0.7);">Families don't know what assets exist, where documents are stored, or how to claim them. Government portals help discovery  but no one solves the <strong style="color:#fff;">end-to-end resolution</strong>.</span>
+      <strong style="color: #E2C48D;">The Real Cause:</strong> <span style="color: rgba(255,255,255,0.7);">Families do not know what exists or how to claim it. Government portals only help search, while nobody handles the <strong style="color:#fff;">full handover from start to finish</strong>.</span>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 4: THE SOLUTION -->
+<!-- SLIDE 4: THE HUMAN PAIN -->
 <!-- ============================================================ -->
 <div class="slide" id="slide-4">
+  <div class="cover-bg" style="background: radial-gradient(ellipse at 80% 10%, rgba(201,112,95,0.10) 0%, transparent 55%), radial-gradient(ellipse at 10% 90%, rgba(168,159,142,0.08) 0%, transparent 50%);"></div>
   <div class="slide-content">
-    <div class="slide-label">Our Solution</div>
-    <h2 class="slide-title">Vaultomi  The Complete<br>Family Protection Platform</h2>
-    <p class="slide-subtitle">Not just a vault. An end-to-end system that stores, verifies, delivers, and helps claim.</p>
-    <div class="flow-row" style="margin-top: 40px;">
-      <div class="flow-step" style="border-color: rgba(59,130,246,0.3);">
-        <h4 style="color: #60A5FA;">1. STORE</h4>
-        <p>Encrypted document vault<br>Zero-knowledge architecture</p>
+    <div class="slide-label" style="color: #E29A8C;">The Human Cost</div>
+    <h2 class="slide-title" style="font-size: 42px; max-width: 1000px;">Grief Is Hard Enough.<br><span class="text-pain">Then the Paperwork Starts.</span></h2>
+    <p class="slide-subtitle" style="font-size: 18px; max-width: 860px;">When a parent passes away or falls ill, the family is left to search, guess, and fight, at the worst moment of their lives.</p>
+    <div class="four-col" style="margin-top: 24px;">
+      <div class="pain-card">
+        <div class="pain-num">PAIN 01</div>
+        <h3>&ldquo;What did they even have?&rdquo;</h3>
+        <p>No list of bank accounts, policies, or investments. Families dig through drawers, emails, and old phones for months.</p>
+        <div class="pain-quote">&ldquo;We found Papa's insurance policy two years later.&rdquo;</div>
       </div>
-      <div class="flow-arrow">&rarr;</div>
-      <div class="flow-step" style="border-color: rgba(139,92,246,0.3);">
-        <h4 style="color: #A78BFA;">2. VERIFY</h4>
-        <p>Video-verified nominees<br>Aadhaar / Govt ID KYC</p>
+      <div class="pain-card">
+        <div class="pain-num">PAIN 02</div>
+        <h3>Lost original papers</h3>
+        <p>Banks and insurers ask for originals. Wills, deeds, and certificates are missing, damaged, or locked away.</p>
+        <div class="pain-quote">&ldquo;The bank would not accept a photocopy.&rdquo;</div>
       </div>
-      <div class="flow-arrow">&rarr;</div>
-      <div class="flow-step" style="border-color: rgba(6,182,212,0.3);">
-        <h4 style="color: #22D3EE;">3. MONITOR</h4>
-        <p>Annual life-status checks<br>Email + SMS + Phone</p>
+      <div class="pain-card">
+        <div class="pain-num">PAIN 03</div>
+        <h3>Endless claim runaround</h3>
+        <p>Different forms for every bank. Visit after visit, rejection after rejection. Most families give up.</p>
+        <div class="pain-quote">&ldquo;Eleven trips to the branch. Still not settled.&rdquo;</div>
       </div>
-      <div class="flow-arrow">&rarr;</div>
-      <div class="flow-step" style="border-color: rgba(16,185,129,0.3);">
-        <h4 style="color: #34D399;">4. RELEASE</h4>
-        <p>Automated to nominees<br>After 3 failed check-ins</p>
-      </div>
-      <div class="flow-arrow">&rarr;</div>
-      <div class="flow-step" style="border-color: rgba(245,158,11,0.3);">
-        <h4 style="color: #FBBF24;">5. DELIVER</h4>
-        <p>Physical docs with video<br>verification at handover</p>
-      </div>
-      <div class="flow-arrow">&rarr;</div>
-      <div class="flow-step" style="border-color: rgba(239,68,68,0.3);">
-        <h4 style="color: #F87171;">6. ASSIST</h4>
-        <p>Claim support for<br>insurance, bank, legal</p>
+      <div class="pain-card">
+        <div class="pain-num">PAIN 04</div>
+        <h3>Family fights and fraud</h3>
+        <p>No clear nominee, no proof of wishes. Disputes break families apart, and fraudsters target the confusion.</p>
+        <div class="pain-quote">&ldquo;Our relatives stopped speaking to us.&rdquo;</div>
       </div>
     </div>
-    <div class="highlight-box green" style="margin-top: 32px;">
-      <strong style="color: #34D399;">Key Insight:</strong> <span style="color: rgba(255,255,255,0.7);">Every existing competitor stops at steps 1&ndash;4. <strong style="color:#fff;">No one does physical delivery + claim assistance.</strong> This is our moat.</span>
+    <div class="hero-quote" style="margin-top: 18px;">
+      The money was always there. We just never knew it existed, or how to get it.
+      <cite>&mdash; The story of millions of families, every year</cite>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 5: GLOBAL MARKET SIZE -->
+<!-- SLIDE 5: THE SOLUTION -->
 <!-- ============================================================ -->
 <div class="slide" id="slide-5">
   <div class="slide-content">
+    <div class="slide-label">Our Solution</div>
+    <h2 class="slide-title">Vaultomi: The Complete<br>Family Protection Platform</h2>
+    <p class="slide-subtitle">More than storage. One simple system that saves, checks, shares, and helps families claim.</p>
+    <div class="flow-row" style="margin-top: 40px;">
+      <div class="flow-step" style="border-color: rgba(201,166,107,0.3);">
+        <h4 style="color: #E2C48D;">1. STORE</h4>
+        <p>Locked digital vault<br>Only you hold the key</p>
+      </div>
+      <div class="flow-arrow">&rarr;</div>
+      <div class="flow-step" style="border-color: rgba(168,159,142,0.3);">
+        <h4 style="color: #D9D2C3;">2. VERIFY</h4>
+        <p>Video checked nominees<br>Aadhaar or Govt ID</p>
+      </div>
+      <div class="flow-arrow">&rarr;</div>
+      <div class="flow-step" style="border-color: rgba(127,178,169,0.3);">
+        <h4 style="color: #A9CFC8;">3. CHECK IN</h4>
+        <p>Yearly safety checks<br>Email, SMS, and call</p>
+      </div>
+      <div class="flow-arrow">&rarr;</div>
+      <div class="flow-step" style="border-color: rgba(111,184,146,0.3);">
+        <h4 style="color: #9FD3B5;">4. RELEASE</h4>
+        <p>Shared with nominees<br>After 3 missed checks</p>
+      </div>
+      <div class="flow-arrow">&rarr;</div>
+      <div class="flow-step" style="border-color: rgba(201,112,95,0.3);">
+        <h4 style="color: #E29A8C;">5. HELP CLAIM</h4>
+        <p>Step by step support<br>For banks and insurance</p>
+      </div>
+    </div>
+    <div class="highlight-box green" style="margin-top: 32px;">
+      <strong style="color: #9FD3B5;">Our Edge:</strong> <span style="color: rgba(255,255,255,0.7);">Other apps stop at Steps 1 to 4. <strong style="color:#fff;">Only Vaultomi guides families all the way through their claims.</strong></span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SLIDE 6: PAIN TO FIX -->
+<!-- ============================================================ -->
+<div class="slide" id="slide-6">
+  <div class="cover-bg" style="background: radial-gradient(ellipse at 15% 20%, rgba(201,112,95,0.07) 0%, transparent 50%), radial-gradient(ellipse at 85% 80%, rgba(111,184,146,0.10) 0%, transparent 55%);"></div>
+  <div class="slide-content">
+    <div class="slide-label" style="color: #9FD3B5;">How Vaultomi Fixes It</div>
+    <h2 class="slide-title" style="font-size: 40px; max-width: 1000px;">Every Pain Has a <span class="text-gradient" style="background: var(--gradient4); -webkit-background-clip: text; background-clip: text;">Simple Fix</span></h2>
+    <p class="slide-subtitle" style="font-size: 17px; max-width: 820px;">Set it up once. Vaultomi handles the rest, so your family never has to search, guess, or fight.</p>
+    <div class="fix-grid">
+      <div class="fix-head">
+        <div style="color: #E29A8C;">Without Vaultomi</div>
+        <div></div>
+        <div style="color: #9FD3B5;">With Vaultomi</div>
+      </div>
+      <div class="fix-row">
+        <div class="fix-pain"><strong>Nobody knows</strong> what accounts, policies, or investments exist.</div>
+        <div class="fix-arrow"><span>&rarr;</span></div>
+        <div class="fix-cure"><strong>One locked vault</strong> lists every asset and document. Only you hold the key.</div>
+      </div>
+      <div class="fix-row">
+        <div class="fix-pain"><strong>Original papers</strong> are lost, damaged, or hidden.</div>
+        <div class="fix-arrow"><span>&rarr;</span></div>
+        <div class="fix-cure"><strong>Every document in one vault</strong>, with notes on where each original is kept.</div>
+      </div>
+      <div class="fix-row">
+        <div class="fix-pain"><strong>Months of claim runaround</strong> across banks and insurers.</div>
+        <div class="fix-arrow"><span>&rarr;</span></div>
+        <div class="fix-cure"><strong>Step-by-step claim help</strong>: the right forms, for every bank and insurer.</div>
+      </div>
+      <div class="fix-row">
+        <div class="fix-pain"><strong>Family disputes</strong> and fraud over unclear wishes.</div>
+        <div class="fix-arrow"><span>&rarr;</span></div>
+        <div class="fix-cure"><strong>Video-verified nominees</strong> with Aadhaar or Govt ID. Clear, provable wishes.</div>
+      </div>
+      <div class="fix-row">
+        <div class="fix-pain"><strong>Plans go out of date</strong> and nobody notices until too late.</div>
+        <div class="fix-arrow"><span>&rarr;</span></div>
+        <div class="fix-cure"><strong>Yearly safety checks</strong> by email, SMS, and call keep everything current.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SLIDE 7: GLOBAL MARKET SIZE -->
+<!-- ============================================================ -->
+<div class="slide" id="slide-7">
+  <div class="slide-content">
     <div class="slide-label">Global Market</div>
     <h2 class="slide-title" style="font-size: 40px;">$23B Market Today. $44B by 2030.</h2>
-    <p class="slide-subtitle">We sit at the intersection of four high-growth markets.</p>
+    <p class="slide-subtitle">Vaultomi connects four fast growing markets.</p>
     <div class="four-col" style="margin-top: 32px;">
       <div class="feature-card">
         <div class="feature-icon icon-blue">&#9878;</div>
         <h3>Digital Legacy</h3>
         <div class="stat-number" style="font-size: 28px;">$23B</div>
-        <p style="margin-top: 8px;">2025 &rarr; $44B by 2030<br><strong style="color: #60A5FA;">13.7% CAGR</strong></p>
+        <p style="margin-top: 8px;">2025 &rarr; $44B by 2030<br><strong style="color: #E2C48D;">13.7% yearly growth</strong></p>
       </div>
       <div class="feature-card">
         <div class="feature-icon icon-purple">&#9733;</div>
-        <h3>Digital Vault</h3>
+        <h3>Digital Vaults</h3>
         <div class="stat-number purple" style="font-size: 28px;">$1.5B</div>
-        <p style="margin-top: 8px;">2026 &rarr; $3.5B by 2033<br><strong style="color: #A78BFA;">14.5% CAGR</strong></p>
+        <p style="margin-top: 8px;">2026 &rarr; $3.5B by 2033<br><strong style="color: #D9D2C3;">14.5% yearly growth</strong></p>
       </div>
       <div class="feature-card">
         <div class="feature-icon icon-green">&#9830;</div>
-        <h3>WealthTech</h3>
+        <h3>Wealth Tools</h3>
         <div class="stat-number green" style="font-size: 28px;">$8.6B</div>
-        <p style="margin-top: 8px;">2025 &rarr; $24B by 2032<br><strong style="color: #34D399;">15.6% CAGR</strong></p>
+        <p style="margin-top: 8px;">2025 &rarr; $24B by 2032<br><strong style="color: #9FD3B5;">15.6% yearly growth</strong></p>
       </div>
       <div class="feature-card">
         <div class="feature-icon icon-cyan">&#9881;</div>
-        <h3>LegalTech</h3>
+        <h3>Legal Tech</h3>
         <div class="stat-number cyan" style="font-size: 28px;">$34B</div>
-        <p style="margin-top: 8px;">2025 &rarr; $64B by 2033<br><strong style="color: #22D3EE;">9.4% CAGR</strong></p>
+        <p style="margin-top: 8px;">2025 &rarr; $64B by 2033<br><strong style="color: #A9CFC8;">9.4% yearly growth</strong></p>
       </div>
-    </div>
-    <div class="highlight-box" style="margin-top: 24px;">
-      <!-- <strong style="color: #60A5FA;">Regional Opportunity:</strong> <span style="color: rgba(255,255,255,0.7);">North America: 40% of market. <strong style="color:#fff;">Asia-Pacific is the fastest-growing at 13&ndash;18% CAGR</strong>  validating our India-first strategy.</span> -->
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 6: GREAT WEALTH TRANSFER -->
+<!-- SLIDE 8: GREAT WEALTH TRANSFER -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-6">
+<div class="slide" id="slide-8">
   <div class="slide-content">
-    <div class="slide-label">Macro Tailwind</div>
+    <div class="slide-label">Big Market Trend</div>
     <h2 class="slide-title" style="font-size: 42px;">The Great Wealth Transfer:<br>$105 Trillion Over 25 Years</h2>
     <div class="two-col" style="margin-top: 32px;">
       <div>
         <ul class="bullet-list">
-          <li><strong>$84.4 trillion</strong> will pass from Baby Boomers to heirs by 2045</li>
-          <li><strong>$2.5 trillion</strong> transferring annually  starting now</li>
-          <li>Americans 55+ control <strong>$124T (73%)</strong> of total US wealth</li>
-          <li><strong>50%</strong> of the transfer comes from just <strong>2%</strong> of households</li>
-          <li>By 2050, <strong>1 in 6 people</strong> globally will be 65+</li>
+          <li><strong>$84.4 trillion</strong> will pass from older generations to families by 2045</li>
+          <li><strong>$2.5 trillion</strong> is moving to heirs every single year starting now</li>
+          <li>Americans aged 55+ hold <strong>$124T (73%)</strong> of total US wealth</li>
+          <li><strong>50%</strong> of this wealth comes from just <strong>2%</strong> of households</li>
+          <li>By 2050, <strong>1 in 6 people</strong> globally will be over 65</li>
         </ul>
       </div>
       <div>
         <div class="highlight-box orange">
-          <h3 style="font-size: 18px; margin-bottom: 12px; color: #FBBF24;">The Planning Gap</h3>
+          <h3 style="font-size: 18px; margin-bottom: 12px; color: #E2C48D;">The Planning Gap</h3>
           <ul class="bullet-list" style="font-size: 14px;">
             <li>Only <strong>24% of Americans</strong> have a will (down from 40% in 2016)</li>
-            <li><strong>85%+</strong> of Indians have no estate plan</li>
-            <li><strong>&pound;19.4B</strong> in pensions lost in the UK</li>
-            <li>32% of Millennials expect inheritance  only 22% of Boomers plan to leave one</li>
+            <li>Over <strong>85%</strong> of Indians have no family asset plan</li>
+            <li><strong>&pound;19.4B</strong> in pensions are lost in the UK</li>
+            <li>32% of younger adults expect an inheritance, yet only 22% of parents have a plan</li>
           </ul>
         </div>
-        <p style="margin-top: 16px; font-size: 15px; color: rgba(255,255,255,0.7);"><strong style="color: #fff;">The wealth exists. The planning doesn't.</strong> Vaultomi bridges this gap.</p>
+        <p style="margin-top: 16px; font-size: 15px; color: rgba(255,255,255,0.7);"><strong style="color: #fff;">The wealth is there, but the plan is missing.</strong> Vaultomi fills that gap.</p>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 7: COMPETITIVE LANDSCAPE -->
+<!-- SLIDE 9: COMPETITIVE LANDSCAPE -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-7">
+<div class="slide" id="slide-9">
   <div class="slide-content scroll-content">
     <div class="slide-label">Competition</div>
-    <h2 class="slide-title" style="font-size: 38px;">Fragmented Market. No One Does What We Do.</h2>
+    <h2 class="slide-title" style="font-size: 38px;">No Competitor Offers the Complete Solution</h2>
     <table class="deck-table">
       <thead>
         <tr>
@@ -792,132 +1291,123 @@
           <th>GoodTrust</th>
           <th>DGLegacy</th>
           <th>Clocr</th>
-          <th style="background: rgba(59,130,246,0.2); color: #fff;">Vaultomi</th>
+          <th style="background: rgba(201,166,107,0.2); color: #fff;">Vaultomi</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>Encrypted Vault</td>
+          <td>Locked Vault</td>
           <td><span class="cross">Limited</span></td>
           <td><span class="check">5GB</span></td>
           <td><span class="check">Yes</span></td>
           <td><span class="check">Yes</span></td>
           <td><span class="check">Yes</span></td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check"><strong>Scalable</strong></span></td>
+          <td style="background: rgba(201,166,107,0.05);"><span class="check"><strong>Flexible Size</strong></span></td>
         </tr>
         <tr>
-          <td>Legal Will/Trust</td>
+          <td>Legal Will / Trust</td>
           <td><span class="check">Core</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="check">Yes</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="check">Basic</span></td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check">Partner</span></td>
+          <td style="background: rgba(201,166,107,0.05);"><span class="check">Via Partners</span></td>
         </tr>
         <tr>
-          <td><strong style="color: #FBBF24;">Video-Verified Nominees</strong></td>
+          <td><strong style="color: #E2C48D;">Video Verified Nominees</strong></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check"><strong>UNIQUE</strong></span></td>
+          <td style="background: rgba(201,166,107,0.05);"><span class="check"><strong>ONLY US</strong></span></td>
         </tr>
         <tr>
-          <td><strong style="color: #FBBF24;">Life-Status Verification</strong></td>
+          <td><strong style="color: #E2C48D;">Yearly Safety Check</strong></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td>Email only</td>
-          <td>Heartbeat</td>
+          <td>Basic</td>
           <td><span class="cross">No</span></td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check"><strong>Multi-Channel</strong></span></td>
+          <td style="background: rgba(201,166,107,0.05);"><span class="check"><strong>Email, SMS &amp; Call</strong></span></td>
         </tr>
         <tr>
-          <td><strong style="color: #FBBF24;">Physical Doc Delivery</strong></td>
+          <td><strong style="color: #E2C48D;">Claim Support</strong></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
           <td><span class="cross">No</span></td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check"><strong>UNIQUE</strong></span></td>
+          <td style="background: rgba(201,166,107,0.05);"><span class="check"><strong>ONLY US</strong></span></td>
         </tr>
         <tr>
-          <td><strong style="color: #FBBF24;">Claim Assistance</strong></td>
-          <td><span class="cross">No</span></td>
-          <td><span class="cross">No</span></td>
-          <td><span class="cross">No</span></td>
-          <td><span class="cross">No</span></td>
-          <td><span class="cross">No</span></td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check"><strong>UNIQUE</strong></span></td>
-        </tr>
-        <tr>
-          <td>Global / Multi-Market</td>
+          <td>Global Reach</td>
           <td>US only</td>
           <td>US only</td>
           <td>US only</td>
           <td>Global</td>
           <td>US only</td>
-          <td style="background: rgba(59,130,246,0.05);"><span class="check"><strong>Global</strong></span></td>
+          <td style="background: rgba(201,166,107,0.05);"><span class="check"><strong>Global</strong></span></td>
         </tr>
         <tr>
-          <td>Funding</td>
+          <td>Funding Raised</td>
           <td>$82.5M</td>
           <td>$16.4M</td>
           <td>$13.4M</td>
           <td>N/A</td>
           <td>$506K</td>
-          <td style="background: rgba(59,130,246,0.05);"><strong style="color: #60A5FA;">Raising</strong></td>
+          <td style="background: rgba(201,166,107,0.05);"><strong style="color: #E2C48D;">Raising Now</strong></td>
         </tr>
       </tbody>
     </table>
     <div class="highlight-box green" style="margin-top: 20px;">
-      <strong style="color: #34D399;">4 Features NO Competitor Has:</strong> <span style="color: rgba(255,255,255,0.7);">Video-Verified Nominees + Physical Document Delivery + Claim Assistance + Multi-Channel Life Verification. This is our defensible moat.</span>
+      <strong style="color: #9FD3B5;">3 Features Nobody Else Has:</strong> <span style="color: rgba(255,255,255,0.7);">Video verified nominees, claim support, and multi channel safety checks.</span>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 8: INDIA SECTION DIVIDER -->
+<!-- SLIDE 10: INDIA SECTION DIVIDER -->
 <!-- ============================================================ -->
-<div class="slide section-divider" id="slide-8">
+<div class="slide section-divider" id="slide-10">
   <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
   <div class="slide-content" style="text-align: center;">
-    <div class="slide-label" style="color: #FBBF24; letter-spacing: 5px;">India-First Strategy</div>
+    <div class="slide-label" style="color: #E2C48D; letter-spacing: 5px;">India First Strategy</div>
     <h2 class="slide-title" style="font-size: 56px; max-width: 100%; text-align: center;">
-      Why We're Launching<br>in <span style="background: linear-gradient(135deg, #F59E0B, #10B981); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">India</span> First
+      Why We Are Launching<br>in <span style="background: linear-gradient(135deg, #C9A66B, #6FB892); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">India</span> First
     </h2>
     <p class="slide-subtitle" style="max-width: 700px; margin: 24px auto 0; text-align: center;">
-      The world's largest unaddressed market for posthumous asset resolution. Massive pain. Zero competition. Regulatory tailwind.
+      Huge unclaimed money problem, supportive new laws, and zero complete competitors.
     </p>
     <div class="stats-row" style="justify-content: center; margin-top: 36px; flex-wrap: wrap;">
       <div class="stat-card" style="max-width: 220px; min-width: 180px; text-align: center;">
-        <div class="stat-number" style="font-size: 30px; background: linear-gradient(135deg, #F59E0B, #EF4444); -webkit-background-clip: text; background-clip: text;">$12.5B</div>
+        <div class="stat-number" style="font-size: 30px; background: linear-gradient(135deg, #C9A66B, #C9705F); -webkit-background-clip: text; background-clip: text;">$12.5B</div>
         <div class="stat-label">Unclaimed assets in India (INR 1.04L Cr)</div>
       </div>
       <div class="stat-card" style="max-width: 220px; min-width: 180px; text-align: center;">
         <div class="stat-number green" style="font-size: 30px;">1.03B</div>
-        <div class="stat-label">Internet users, 87% fintech adoption rate</div>
+        <div class="stat-label">Internet users with 87% digital finance use</div>
       </div>
       <div class="stat-card" style="max-width: 220px; min-width: 180px; text-align: center;">
         <div class="stat-number purple" style="font-size: 30px;">85%+</div>
-        <div class="stat-label">Indians have no will or estate plan</div>
+        <div class="stat-label">Indians have no will or asset plan</div>
       </div>
       <div class="stat-card" style="max-width: 220px; min-width: 180px; text-align: center;">
         <div class="stat-number cyan" style="font-size: 30px;">ZERO</div>
-        <div class="stat-label">Direct competitors with full feature set</div>
+        <div class="stat-label">Direct competitors with all features</div>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 9: INDIA - THE PROBLEM -->
+<!-- SLIDE 11: INDIA: THE PROBLEM -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-9">
+<div class="slide" id="slide-11">
   <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
   <div class="slide-content">
-    <div class="slide-label" style="color: #FBBF24;">India  The Crisis</div>
-    <h2 class="slide-title" style="font-size: 38px;">INR 1.04 Lakh Crore Lost.<br>Government Campaigns Can't Fix This.</h2>
+    <div class="slide-label" style="color: #E2C48D;">India: The Crisis</div>
+    <h2 class="slide-title" style="font-size: 38px;">INR 1.04 Lakh Crore Unclaimed.<br>Search Portals Are Not Enough.</h2>
     <div class="two-col" style="margin-top: 28px;">
       <div>
         <table class="deck-table">
@@ -925,27 +1415,27 @@
             <tr><th>Category</th><th>Unclaimed Amount</th></tr>
           </thead>
           <tbody>
-            <tr><td>Bank Deposits (RBI DEA Fund)</td><td><strong style="color: #FBBF24;">INR 60,518 Cr</strong></td></tr>
-            <tr><td>Total Unclaimed Bank Deposits</td><td><strong style="color: #FBBF24;">INR 78,213 Cr</strong></td></tr>
-            <tr><td>Unclaimed Insurance (IRDAI)</td><td><strong style="color: #FBBF24;">INR 8,974 Cr</strong></td></tr>
-            <tr><td>Unclaimed Life Insurance</td><td><strong style="color: #FBBF24;">INR 20,062 Cr</strong></td></tr>
-            <tr><td>Unclaimed Mutual Funds (SEBI)</td><td><strong style="color: #FBBF24;">INR 3,749 Cr</strong></td></tr>
-            <tr><td style="border-bottom: 2px solid rgba(245,158,11,0.4);"><strong style="color: #fff;">TOTAL (PM's Statement)</strong></td><td style="border-bottom: 2px solid rgba(245,158,11,0.4);"><strong style="color: #F59E0B; font-size: 18px;">INR 1.04 Lakh Crore</strong></td></tr>
+            <tr><td>Bank Deposits (RBI Fund)</td><td><strong style="color: #E2C48D;">INR 60,518 Cr</strong></td></tr>
+            <tr><td>Total Unclaimed Bank Deposits</td><td><strong style="color: #E2C48D;">INR 78,213 Cr</strong></td></tr>
+            <tr><td>Unclaimed Insurance (IRDAI)</td><td><strong style="color: #E2C48D;">INR 8,974 Cr</strong></td></tr>
+            <tr><td>Unclaimed Life Insurance</td><td><strong style="color: #E2C48D;">INR 20,062 Cr</strong></td></tr>
+            <tr><td>Unclaimed Mutual Funds (SEBI)</td><td><strong style="color: #E2C48D;">INR 3,749 Cr</strong></td></tr>
+            <tr><td style="border-bottom: 2px solid rgba(201,166,107,0.4);"><strong style="color: #fff;">TOTAL (PM's Statement)</strong></td><td style="border-bottom: 2px solid rgba(201,166,107,0.4);"><strong style="color: #C9A66B; font-size: 18px;">INR 1.04 Lakh Crore</strong></td></tr>
           </tbody>
         </table>
       </div>
       <div>
         <div class="highlight-box orange">
-          <h3 style="font-size: 16px; margin-bottom: 12px; color: #FBBF24;">Government's "Your Money, Your Right" Campaign</h3>
+          <h3 style="font-size: 16px; margin-bottom: 12px; color: #E2C48D;">Government's "Your Money, Your Right" Drive</h3>
           <ul class="bullet-list" style="font-size: 14px;">
-            <li>Launched Oct&ndash;Dec 2025 across <strong>748 districts</strong></li>
-            <li>Returned only <strong>INR 5,777 Cr</strong> against 22.95 lakh claims</li>
-            <li>UDGAM portal: <strong>18.86 lakh</strong> registered users</li>
-            <li style="color: #FBBF24;"><strong>Portals help discovery but don't solve the root cause</strong></li>
+            <li>Ran Oct to Dec 2025 across <strong>748 districts</strong></li>
+            <li>Returned only <strong>INR 5,777 Cr</strong> across 22.95 lakh claims</li>
+            <li>UDGAM portal has <strong>18.86 lakh</strong> registered users</li>
+            <li style="color: #E2C48D;"><strong>Portals help search, but do not stop assets from getting lost</strong></li>
           </ul>
         </div>
         <div class="highlight-box green" style="margin-top: 16px;">
-          <strong style="color: #34D399;">Vaultomi solves the root cause:</strong> <span style="color: rgba(255,255,255,0.7);">Nominees know exactly what exists + get automated access + receive claim assistance.</span>
+          <strong style="color: #9FD3B5;">How Vaultomi Fixes It:</strong> <span style="color: rgba(255,255,255,0.7);">Nominees see what exists, get automatic access, and receive claim support.</span>
         </div>
       </div>
     </div>
@@ -953,296 +1443,295 @@
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 10: INDIA - REGULATORY TAILWIND -->
-<!-- ============================================================ -->
-<div class="slide" id="slide-10">
-  <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
-  <div class="slide-content">
-    <div class="slide-label" style="color: #FBBF24;">India  Regulatory Tailwind</div>
-    <h2 class="slide-title" style="font-size: 38px;">DPDPA 2023 Creates the Legal Framework<br>We Need to Operate</h2>
-    <div class="two-col" style="margin-top: 28px;">
-      <div>
-        <div class="feature-card" style="margin-bottom: 20px; border-color: rgba(245,158,11,0.2);">
-          <h3 style="color: #FBBF24;">Section 14  Right to Nominate</h3>
-          <p>Allows data principals to appoint nominees to manage their digital data after death or incapacity. <strong style="color: #fff;">This is exactly Vaultomi's core mechanism.</strong></p>
-        </div>
-        <div class="feature-card" style="margin-bottom: 20px; border-color: rgba(16,185,129,0.2);">
-          <h3 style="color: #34D399;">Rule 13 (DPDP Rules 2025)</h3>
-          <p>Operationalizes the nomination process. Notified Nov 13, 2025. Phased implementation underway. <strong style="color: #fff;">We're building on law, not around it.</strong></p>
-        </div>
-        <div class="feature-card" style="border-color: rgba(59,130,246,0.2);">
-          <h3 style="color: #60A5FA;">RBI Nominee Update (Nov 2025)</h3>
-          <p>Banks now allow up to 4 nominees per deposit account  simultaneous or successive. <strong style="color:#fff;">Signals regulatory momentum.</strong></p>
-        </div>
-      </div>
-      <div>
-        <h3 style="font-size: 18px; margin-bottom: 16px;">Additional Compliance Framework</h3>
-        <ul class="bullet-list" style="font-size: 14px;">
-          <li><strong>IT Act, 2000</strong>  Electronic records, digital signatures</li>
-          <li><strong>Indian Succession Act, 1925</strong>  Property succession (lex situs)</li>
-          <li><strong>RBI Guidelines</strong>  Data localization, KYC/AML</li>
-          <li><strong>IRDAI Guidelines</strong>  Insurance claim & nominee processes</li>
-          <li><strong>Bharatiya Sakshya Adhiniyam</strong>  Electronic records as evidence</li>
-        </ul>
-        <div class="highlight-box" style="margin-top: 20px;">
-          <strong style="color: #60A5FA;">Legal Feasibility: HIGH</strong>
-          <p style="color: rgba(255,255,255,0.6); font-size: 14px; margin-top: 8px;">DPDPA Section 14 + Rule 13 provide explicit legal backing. Supreme Court (Shakti Yezdani, 2023) clarified nominee framework. Our workflow is legally sound.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ============================================================ -->
-<!-- SLIDE 11: INDIA - MARKET LANDSCAPE -->
-<!-- ============================================================ -->
-<div class="slide" id="slide-11">
-  <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
-  <div class="slide-content">
-    <div class="slide-label" style="color: #FBBF24;">India  Market Landscape</div>
-    <h2 class="slide-title" style="font-size: 38px;">India's Fintech Engine Powers Our Distribution</h2>
-    <div class="stats-row">
-      <div class="stat-card">
-        <div class="stat-number" style="font-size: 30px;">$51.3B</div>
-        <div class="stat-label">India Fintech Market (2026) &rarr; $109B by 2031</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number green" style="font-size: 30px;">87%</div>
-        <div class="stat-label">Fintech adoption rate (vs. 67% global average)</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number purple" style="font-size: 30px;">9,000+</div>
-        <div class="stat-label">Fintech companies in India  3rd largest ecosystem</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-number cyan" style="font-size: 30px;">1.03B</div>
-        <div class="stat-label">Internet users. 1.14B smartphone owners</div>
-      </div>
-    </div>
-    <div class="two-col" style="margin-top: 28px;">
-      <div>
-        <h3 style="font-size: 18px; margin-bottom: 12px;">India TAM: $80&ndash;150M by 2028</h3>
-        <ul class="bullet-list" style="font-size: 14px;">
-          <li>~3.5 crore HNI/upper-middle-class households</li>
-          <li>Willingness to pay: INR 1,500&ndash;5,000/year</li>
-          <li>Growing at <strong>20&ndash;25% CAGR</strong></li>
-          <li>India DMS market: $0.29B (2026) &rarr; $1.2B+ by 2034</li>
-          <li>Asia-Pacific: <strong>fastest-growing</strong> vault market globally</li>
-        </ul>
-      </div>
-      <div>
-        <h3 style="font-size: 18px; margin-bottom: 12px;">Zero Direct Competition in India</h3>
-        <ul class="bullet-list" style="font-size: 14px;">
-          <li><strong>DigiLocker</strong>  Govt docs only, no posthumous workflow</li>
-          <li><strong>Bank Lockers</strong>  Physical only, no digital access</li>
-          <li><strong>EZWill/WillJini</strong>  Will creation only, no vault</li>
-          <li><strong>Insurer Apps</strong>  Single-issuer, no aggregation</li>
-          <li style="color: #FBBF24;"><strong>No India platform combines vault + nominees + delivery + claims</strong></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ============================================================ -->
-<!-- SLIDE 12: TARGET AUDIENCE -->
+<!-- SLIDE 12: INDIA: SUPPORTIVE LAWS -->
 <!-- ============================================================ -->
 <div class="slide" id="slide-12">
   <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
   <div class="slide-content">
-    <div class="slide-label" style="color: #FBBF24;">India  Target Segments</div>
-    <h2 class="slide-title" style="font-size: 38px;">Three High-Value Beachheads. Then Mass Market.</h2>
-    <div class="three-col" style="margin-top: 28px;">
-      <div class="feature-card" style="border-color: rgba(245,158,11,0.3);">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
-          <span class="tag tag-orange">TIER 1  LAUNCH</span>
+    <div class="slide-label" style="color: #E2C48D;">India: Supportive Laws</div>
+    <h2 class="slide-title" style="font-size: 38px;">India's 2023 Data Privacy Law<br>Supports Our Exact Model</h2>
+    <div class="two-col" style="margin-top: 28px;">
+      <div>
+        <div class="feature-card" style="margin-bottom: 20px; border-color: rgba(201,166,107,0.2);">
+          <h3 style="color: #E2C48D;">DPDPA Section 14: Right to Nominate</h3>
+          <p>Lets users pick a nominee to handle their digital data after death or serious illness. <strong style="color: #fff;">This is exactly how Vaultomi works.</strong></p>
         </div>
-        <h3 style="font-size: 20px; margin-bottom: 8px;">NRIs</h3>
-        <div class="stat-number" style="font-size: 24px; background: linear-gradient(135deg, #F59E0B, #EF4444); -webkit-background-clip: text; background-clip: text;">1.35 Cr Globally</div>
-        <ul class="bullet-list" style="font-size: 13px; margin-top: 12px;">
-          <li>USD income  highest willingness to pay</li>
-          <li>Can't manage Indian documents remotely</li>
-          <li>Complex dual-jurisdiction succession</li>
-          <li>Digitally savvy, SaaS-comfortable</li>
-          <li><strong>Addressable: 20&ndash;30L NRIs with Indian assets</strong></li>
-        </ul>
+        <div class="feature-card" style="margin-bottom: 20px; border-color: rgba(111,184,146,0.2);">
+          <h3 style="color: #9FD3B5;">DPDP Rule 13 (Nov 2025)</h3>
+          <p>Sets clear steps for naming a nominee. Rollout is already underway. <strong style="color: #fff;">We build directly on the law.</strong></p>
+        </div>
+        <div class="feature-card" style="border-color: rgba(201,166,107,0.2);">
+          <h3 style="color: #E2C48D;">RBI Bank Nominee Update (Nov 2025)</h3>
+          <p>Banks now allow up to 4 nominees per account. <strong style="color:#fff;">Shows strong government support.</strong></p>
+        </div>
       </div>
-      <div class="feature-card" style="border-color: rgba(139,92,246,0.3);">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
-          <span class="tag tag-purple">TIER 2  MONTH 3</span>
-        </div>
-        <h3 style="font-size: 20px; margin-bottom: 8px;">HNIs &amp; Seniors</h3>
-        <div class="stat-number purple" style="font-size: 24px;">14 Cr Seniors</div>
-        <ul class="bullet-list purple" style="font-size: 13px; margin-top: 12px;">
-          <li>HNIs: INR 5Cr+ investable assets (~4.5L individuals)</li>
-          <li>Seniors: 8.6% of population, growing to 20% by 2050</li>
-          <li>Most vulnerable to unclaimed assets problem</li>
-          <li>Need agent-assisted onboarding</li>
-          <li><strong>Lifetime plan resonates strongly</strong></li>
+      <div>
+        <h3 style="font-size: 18px; margin-bottom: 16px;">Other Supporting Laws</h3>
+        <ul class="bullet-list" style="font-size: 14px;">
+          <li><strong>IT Act, 2000:</strong> Recognizes digital files and signatures</li>
+          <li><strong>Indian Succession Act, 1925:</strong> Covers property inheritance rules</li>
+          <li><strong>RBI Guidelines:</strong> Covers storing data in India and ID checks</li>
+          <li><strong>IRDAI Guidelines:</strong> Covers insurance nominee and claim rules</li>
+          <li><strong>Digital Evidence Law (BSA):</strong> Accepts digital records as legal proof</li>
         </ul>
-      </div>
-      <div class="feature-card" style="border-color: rgba(6,182,212,0.3);">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
-          <span class="tag tag-blue">TIER 3  MONTH 6</span>
+        <div class="highlight-box" style="margin-top: 20px;">
+          <strong style="color: #E2C48D;">Strong Legal Standing</strong>
+          <p style="color: rgba(255,255,255,0.6); font-size: 14px; margin-top: 8px;">India's privacy law and Supreme Court rulings clearly back our nominee handover process.</p>
         </div>
-        <h3 style="font-size: 20px; margin-bottom: 8px;">Professionals 35&ndash;55</h3>
-        <div class="stat-number cyan" style="font-size: 24px;">~3 Cr Households</div>
-        <ul class="bullet-list cyan" style="font-size: 13px; margin-top: 12px;">
-          <li>INR 15L&ndash;50L income, dual-income families</li>
-          <li>Trigger: property purchase, parent's death, child born</li>
-          <li>Responsive to digital-first marketing</li>
-          <li>LinkedIn, YouTube, fintech influencers</li>
-          <li><strong>Family plan: INR 2,499/year sweet spot</strong></li>
-        </ul>
       </div>
     </div>
-    <p style="margin-top: 20px; font-size: 14px; color: rgba(255,255,255,0.5); text-align: center;">Later expansion: Business owners (6.3 Cr MSMEs) | Single parents | Armed forces families</p>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 13: HOW IT WORKS IN INDIA -->
+<!-- SLIDE 13: INDIA: MARKET LANDSCAPE -->
 <!-- ============================================================ -->
 <div class="slide" id="slide-13">
   <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
   <div class="slide-content">
-    <div class="slide-label" style="color: #FBBF24;">India  How It Works</div>
-    <h2 class="slide-title" style="font-size: 36px;">The Current Nightmare vs. The Vaultomi Way</h2>
+    <div class="slide-label" style="color: #E2C48D;">India: Market Size</div>
+    <h2 class="slide-title" style="font-size: 38px;">India's Digital Growth Powers Our Reach</h2>
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-number" style="font-size: 30px;">$51.3B</div>
+        <div class="stat-label">India digital finance market (2026) &rarr; $109B by 2031</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number green" style="font-size: 30px;">87%</div>
+        <div class="stat-label">Digital finance adoption (vs. 67% global average)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number purple" style="font-size: 30px;">9,000+</div>
+        <div class="stat-label">Fintech companies in India, 3rd largest worldwide</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number cyan" style="font-size: 30px;">1.03B</div>
+        <div class="stat-label">Internet users and 1.14B smartphone owners</div>
+      </div>
+    </div>
     <div class="two-col" style="margin-top: 28px;">
       <div>
-        <div class="feature-card" style="border-color: rgba(239,68,68,0.3); background: rgba(239,68,68,0.04);">
-          <h3 style="color: #F87171; font-size: 16px; margin-bottom: 16px;">TODAY: When a Family Member Dies in India</h3>
-          <ul class="bullet-list" style="font-size: 13px;">
-            <li style="color: rgba(255,255,255,0.6);">Family doesn't know which banks, insurers, or MFs hold accounts</li>
-            <li style="color: rgba(255,255,255,0.6);">Physical documents lost  bank locker keys missing, safe combinations forgotten</li>
-            <li style="color: rgba(255,255,255,0.6);">Succession certificate required from court  <strong style="color: #F87171;">takes 1&ndash;3 years</strong></li>
-            <li style="color: rgba(255,255,255,0.6);">Multiple visits to banks, insurers, registrars  each with different paperwork</li>
-            <li style="color: rgba(255,255,255,0.6);">Family disputes arise over asset existence and distribution</li>
-            <li style="color: rgba(255,255,255,0.6);">Assets go unclaimed &rarr; transferred to government after 10 years</li>
-          </ul>
-          <div style="text-align: center; margin-top: 16px;">
-            <span class="tag tag-red" style="font-size: 14px; padding: 8px 20px;">Average resolution: 2&ndash;5 years</span>
-          </div>
-        </div>
+        <h3 style="font-size: 18px; margin-bottom: 12px;">India Opportunity: $80M to $150M by 2028</h3>
+        <ul class="bullet-list" style="font-size: 14px;">
+          <li>About 3.5 crore wealthy and upper middle class families</li>
+          <li>Comfortable paying INR 1,500 to 5,000 per year</li>
+          <li>Growing at <strong>20% to 25% yearly</strong></li>
+          <li>India digital document market: $0.29B (2026) &rarr; $1.2B+ by 2034</li>
+          <li>Asia Pacific is the <strong>fastest growing</strong> vault market globally</li>
+        </ul>
       </div>
       <div>
-        <div class="feature-card" style="border-color: rgba(16,185,129,0.3); background: rgba(16,185,129,0.04);">
-          <h3 style="color: #34D399; font-size: 16px; margin-bottom: 16px;">WITH VAULTOMI: Automated Resolution</h3>
-          <ul class="bullet-list green" style="font-size: 13px;">
-            <li style="color: rgba(255,255,255,0.6);">All documents pre-organized with tagged categories (bank, insurance, property)</li>
-            <li style="color: rgba(255,255,255,0.6);">Nominees pre-verified via Aadhaar eKYC + video verification</li>
-            <li style="color: rgba(255,255,255,0.6);">Annual life-status check fails &rarr; 3 escalation attempts (email, SMS, phone)</li>
-            <li style="color: rgba(255,255,255,0.6);">Death certificate uploaded &rarr; nominee video-verified &rarr; documents released</li>
-            <li style="color: rgba(255,255,255,0.6);">Physical originals delivered with video verification at handover</li>
-            <li style="color: rgba(255,255,255,0.6);"><strong style="color: #34D399;">Claim assistance guides nominee</strong> through each bank, insurer, and registrar</li>
-          </ul>
-          <div style="text-align: center; margin-top: 16px;">
-            <span class="tag tag-green" style="font-size: 14px; padding: 8px 20px;">Resolution: weeks, not years</span>
-          </div>
-        </div>
+        <h3 style="font-size: 18px; margin-bottom: 12px;">No Complete Competitor in India</h3>
+        <ul class="bullet-list" style="font-size: 14px;">
+          <li><strong>DigiLocker:</strong> Govt files only, no family handover</li>
+          <li><strong>Bank Lockers:</strong> Physical box only, no online access</li>
+          <li><strong>EZWill / WillJini:</strong> Will writing only, no vault</li>
+          <li><strong>Insurer Apps:</strong> One company only, not everything in one place</li>
+          <li style="color: #E2C48D;"><strong>No Indian platform combines vault, nominees, safety checks, and claims</strong></li>
+        </ul>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 14: INDIA GTM & PARTNERSHIPS -->
+<!-- SLIDE 14: TARGET AUDIENCE -->
 <!-- ============================================================ -->
 <div class="slide" id="slide-14">
   <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
   <div class="slide-content">
-    <div class="slide-label" style="color: #FBBF24;">India  Go-to-Market</div>
-    <h2 class="slide-title" style="font-size: 36px;">B2B2C Distribution Through Trusted Institutions</h2>
+    <div class="slide-label" style="color: #E2C48D;">India: Target Customers</div>
+    <h2 class="slide-title" style="font-size: 38px;">Three Core Customer Groups First</h2>
     <div class="three-col" style="margin-top: 28px;">
-      <div class="feature-card" style="border-color: rgba(59,130,246,0.2);">
+      <div class="feature-card" style="border-color: rgba(201,166,107,0.3);">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
+          <span class="tag tag-orange">GROUP 1: LAUNCH</span>
+        </div>
+        <h3 style="font-size: 20px; margin-bottom: 8px;">NRIs</h3>
+        <div class="stat-number" style="font-size: 24px; background: linear-gradient(135deg, #C9A66B, #C9705F); -webkit-background-clip: text; background-clip: text;">1.35 Cr Globally</div>
+        <ul class="bullet-list" style="font-size: 13px; margin-top: 12px;">
+          <li>Earn in USD and gladly pay for peace of mind</li>
+          <li>Hard to manage Indian documents from abroad</li>
+          <li>Must handle inheritance rules across two countries</li>
+          <li>Comfortable using paid online apps</li>
+          <li><strong>Target: 20 to 30 lakh NRIs with Indian assets</strong></li>
+        </ul>
+      </div>
+      <div class="feature-card" style="border-color: rgba(168,159,142,0.3);">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
+          <span class="tag tag-purple">GROUP 2: MONTH 3</span>
+        </div>
+        <h3 style="font-size: 20px; margin-bottom: 8px;">Wealthy &amp; Seniors</h3>
+        <div class="stat-number purple" style="font-size: 24px;">14 Cr Seniors</div>
+        <ul class="bullet-list purple" style="font-size: 13px; margin-top: 12px;">
+          <li>Wealthy families: INR 5Cr+ assets (~4.5L people)</li>
+          <li>Seniors: 8.6% of India today, reaching 20% by 2050</li>
+          <li>Most affected by lost or unclaimed family assets</li>
+          <li>Prefer guided setup help from local agents</li>
+          <li><strong>One time Lifetime plan fits best</strong></li>
+        </ul>
+      </div>
+      <div class="feature-card" style="border-color: rgba(127,178,169,0.3);">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
+          <span class="tag tag-blue">GROUP 3: MONTH 6</span>
+        </div>
+        <h3 style="font-size: 20px; margin-bottom: 8px;">Working Families (Ages 35 to 55)</h3>
+        <div class="stat-number cyan" style="font-size: 24px;">~3 Cr Households</div>
+        <ul class="bullet-list cyan" style="font-size: 13px; margin-top: 12px;">
+          <li>INR 15L to 50L yearly family income</li>
+          <li>Sign up when buying a home, having a child, or losing a parent</li>
+          <li>Easy to reach through online marketing</li>
+          <li>Active on LinkedIn, YouTube, and finance channels</li>
+          <li><strong>Family plan: INR 2,499/year sweet spot</strong></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top: 20px; font-size: 14px; color: rgba(255,255,255,0.5); text-align: center;">Next groups: Small business owners (6.3 Cr) &nbsp;|&nbsp; Single parents &nbsp;|&nbsp; Armed forces families</p>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SLIDE 15: HOW IT WORKS IN INDIA -->
+<!-- ============================================================ -->
+<div class="slide" id="slide-15">
+  <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
+  <div class="slide-content">
+    <div class="slide-label" style="color: #E2C48D;">India: How It Works</div>
+    <h2 class="slide-title" style="font-size: 36px;">Today's Struggle vs. The Vaultomi Way</h2>
+    <div class="two-col" style="margin-top: 28px;">
+      <div>
+        <div class="feature-card" style="border-color: rgba(201,112,95,0.3); background: rgba(201,112,95,0.04);">
+          <h3 style="color: #E29A8C; font-size: 16px; margin-bottom: 16px;">TODAY: When a Loved One Passes Away</h3>
+          <ul class="bullet-list" style="font-size: 13px;">
+            <li style="color: rgba(255,255,255,0.6);">Family does not know which banks or insurers hold accounts</li>
+            <li style="color: rgba(255,255,255,0.6);">Original papers go missing and locker keys are lost</li>
+            <li style="color: rgba(255,255,255,0.6);">Court approval needed for claims <strong style="color: #E29A8C;">takes 1 to 3 years</strong></li>
+            <li style="color: rgba(255,255,255,0.6);">Endless office visits with different paperwork everywhere</li>
+            <li style="color: rgba(255,255,255,0.6);">Family disputes break out over missing assets</li>
+            <li style="color: rgba(255,255,255,0.6);">Unclaimed money goes to the government after 10 years</li>
+          </ul>
+          <div style="text-align: center; margin-top: 16px;">
+            <span class="tag tag-red" style="font-size: 14px; padding: 8px 20px;">Average time: 2 to 5 years</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="feature-card" style="border-color: rgba(111,184,146,0.3); background: rgba(111,184,146,0.04);">
+          <h3 style="color: #9FD3B5; font-size: 16px; margin-bottom: 16px;">WITH VAULTOMI: Simple Guided Handover</h3>
+          <ul class="bullet-list green" style="font-size: 13px;">
+            <li style="color: rgba(255,255,255,0.6);">All files neatly sorted by bank, insurance, and property</li>
+            <li style="color: rgba(255,255,255,0.6);">Nominees verified early with Aadhaar ID and video check</li>
+            <li style="color: rgba(255,255,255,0.6);">Missed yearly check triggers 3 reminders by email, SMS, and call</li>
+            <li style="color: rgba(255,255,255,0.6);">Death certificate uploaded &rarr; nominee verified &rarr; vault unlocked</li>
+            <li style="color: rgba(255,255,255,0.6);"><strong style="color: #9FD3B5;">Our team guides the nominee</strong> through every bank and insurer</li>
+          </ul>
+          <div style="text-align: center; margin-top: 16px;">
+            <span class="tag tag-green" style="font-size: 14px; padding: 8px 20px;">Time to settle: weeks, not years</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- SLIDE 16: INDIA GROWTH & PARTNERSHIPS -->
+<!-- ============================================================ -->
+<div class="slide" id="slide-16">
+  <div class="india-gradient" style="position:absolute;top:0;left:0;right:0;bottom:0;"></div>
+  <div class="slide-content">
+    <div class="slide-label" style="color: #E2C48D;">India: Growth Plan</div>
+    <h2 class="slide-title" style="font-size: 36px;">Reaching Families Through Trusted Partners</h2>
+    <div class="three-col" style="margin-top: 28px;">
+      <div class="feature-card" style="border-color: rgba(201,166,107,0.2);">
         <div class="feature-icon icon-blue">&#9733;</div>
         <h3>Bank Partnerships</h3>
-        <p><strong style="color: #fff;">SBI, HDFC, ICICI, Axis</strong><br><br>Offer SDV as add-on to savings accounts &amp; locker customers. Bank reduces unclaimed deposit liability. We get trusted distribution.</p>
+        <p><strong style="color: #fff;">SBI, HDFC, ICICI, Axis</strong><br><br>Offer Vaultomi to savings and locker holders. Banks cut unclaimed deposits, and we gain trusted reach.</p>
       </div>
-      <div class="feature-card" style="border-color: rgba(139,92,246,0.2);">
+      <div class="feature-card" style="border-color: rgba(168,159,142,0.2);">
         <div class="feature-icon icon-purple">&#9830;</div>
         <h3>Insurance Companies</h3>
-        <p><strong style="color: #fff;">LIC, HDFC Life, ICICI Pru, Max</strong><br><br>Bundle SDV with life insurance policies. Insurer reduces INR 8,974 Cr unclaimed liability. We get high-intent users at purchase.</p>
+        <p><strong style="color: #fff;">LIC, HDFC Life, ICICI Pru, Max</strong><br><br>Bundle Vaultomi with life policies. Insurers cut INR 8,974 Cr in unclaimed payouts, and we meet ready buyers.</p>
       </div>
-      <div class="feature-card" style="border-color: rgba(16,185,129,0.2);">
+      <div class="feature-card" style="border-color: rgba(111,184,146,0.2);">
         <div class="feature-icon icon-green">&#9881;</div>
-        <h3>Legal &amp; CA Networks</h3>
-        <p><strong style="color: #fff;">Top law firms, CA associations</strong><br><br>Legal validation + HNI referrals. CAs recommend during tax planning. Commission-based referral model.</p>
+        <h3>Lawyers &amp; CAs</h3>
+        <p><strong style="color: #fff;">Top law firms and tax advisors</strong><br><br>Advisors recommend Vaultomi to wealthy families during tax planning for a referral fee.</p>
       </div>
     </div>
     <div class="two-col" style="margin-top: 24px;">
       <div class="highlight-box" style="margin-top: 0;">
-        <h3 style="font-size: 16px; margin-bottom: 12px; color: #60A5FA;">Phase 1: Digital (M1&ndash;6)</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.6);">SEO/Content ("unclaimed assets India"), YouTube (Hindi + English), LinkedIn (NRIs), fintech influencers, Google/Meta ads</p>
+        <h3 style="font-size: 16px; margin-bottom: 12px; color: #E2C48D;">Phase 1: Online Launch (Months 1 to 6)</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.6);">Search articles, Hindi and English YouTube videos, LinkedIn for NRIs, finance creators, and Google/Meta ads</p>
       </div>
       <div class="highlight-box" style="margin-top: 0;">
-        <h3 style="font-size: 16px; margin-bottom: 12px; color: #A78BFA;">Phase 2: B2B2C + Agents (M6&ndash;18)</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.6);">Bank/insurer integration, wealth manager channel, local agent network for seniors in Tier 1 & 2 cities, NRI convention presence</p>
+        <h3 style="font-size: 16px; margin-bottom: 12px; color: #D9D2C3;">Phase 2: Partners &amp; Agents (Months 6 to 18)</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.6);">Bank and insurer partnerships, wealth advisors, local agents helping seniors in big cities, and NRI events</p>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 15: GLOBAL EXPANSION STRATEGY -->
+<!-- SLIDE 17: GLOBAL EXPANSION STRATEGY -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-15">
+<div class="slide" id="slide-17">
   <div class="cover-bg"></div>
   <div class="slide-content">
     <div class="slide-label">Global Expansion</div>
     <h2 class="slide-title" style="font-size: 38px;">India First. Then the World.</h2>
-    <p class="slide-subtitle" style="font-size: 17px;">India validates the model at lower cost. The same playbook scales globally with market-specific compliance.</p>
+    <p class="slide-subtitle" style="font-size: 17px;">India lets us prove the model at lower cost, then expand worldwide with local legal compliance.</p>
     <div class="timeline" style="margin-top: 40px;">
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-label">Phase 1: M1&ndash;9</div>
-        <div class="timeline-title">India MVP</div>
-        <div class="timeline-desc">NRI beta &rarr; India public launch. Tier 1 cities. Digital + first bank partnerships. P0 features. SOC 2 cert.</div>
+        <div class="timeline-label">Phase 1: Months 1 to 9</div>
+        <div class="timeline-title">India Launch</div>
+        <div class="timeline-desc">NRI early launch, then major Indian cities. Core vault features, first bank partners, and security audit.</div>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-label">Phase 2: M9&ndash;15</div>
+        <div class="timeline-label">Phase 2: Months 9 to 15</div>
         <div class="timeline-title">US &amp; UK Launch</div>
-        <div class="timeline-desc">RUFADAA compliance. AARP/Age UK partnerships. Mobile app. Claim assistance. Enterprise dashboard.</div>
+        <div class="timeline-desc">Local digital access laws, senior group partners, mobile app, claim support, and partner dashboard.</div>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-label">Phase 3: M15&ndash;24</div>
-        <div class="timeline-title">UAE + Australia</div>
-        <div class="timeline-desc">Expat corridor. DIFC entity. Physical delivery rollout. Agent network for seniors.</div>
+        <div class="timeline-label">Phase 3: Months 15 to 24</div>
+        <div class="timeline-title">UAE &amp; Australia</div>
+        <div class="timeline-desc">Large expat families, Dubai office, and local senior support agents.</div>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-label">Phase 4: M24&ndash;36</div>
-        <div class="timeline-title">EU Expansion</div>
-        <div class="timeline-desc">France first (strongest law). Germany, Netherlands. White-label API. AI features.</div>
+        <div class="timeline-label">Phase 4: Months 24 to 36</div>
+        <div class="timeline-title">Europe Growth</div>
+        <div class="timeline-desc">Start in France, then Germany and Netherlands. Launch partner software tools and smart file sorting.</div>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-label">Phase 5: M36&ndash;48</div>
-        <div class="timeline-title">Category Leadership</div>
-        <div class="timeline-desc">15+ countries. Crypto inheritance. Potential acquisitions. IPO readiness.</div>
+        <div class="timeline-label">Phase 5: Months 36 to 48</div>
+        <div class="timeline-title">Global Leader</div>
+        <div class="timeline-desc">15+ countries, digital asset handover, strategic deals, and readiness for public listing.</div>
       </div>
     </div>
     <div class="highlight-box green" style="margin-top: 32px;">
-      <strong style="color: #34D399;">Why India First?</strong> <span style="color: rgba(255,255,255,0.7);">Lower burn rate. Largest unaddressed pain (INR 1.04L Cr unclaimed). DPDPA Section 14 provides strongest legal framework globally. NRI segment bridges India&ndash;US/UK markets. Physical delivery is most critical in India (originals required for property, courts).</span>
+      <strong style="color: #9FD3B5;">Why India First?</strong> <span style="color: rgba(255,255,255,0.7);">Lower launch cost, INR 1.04L Cr unclaimed money, strong new privacy laws, NRI links to US/UK, and high need for guided claim help.</span>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 16: BUSINESS MODEL -->
+<!-- SLIDE 18: BUSINESS MODEL -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-16">
+<div class="slide" id="slide-18">
   <div class="slide-content">
     <div class="slide-label">Business Model</div>
-    <h2 class="slide-title" style="font-size: 38px;">Multi-Layer Revenue. High Retention. Expanding ARPU.</h2>
+    <h2 class="slide-title" style="font-size: 38px;">Three Income Streams &amp; Strong Loyalty</h2>
     <div class="two-col" style="margin-top: 28px;">
       <div>
-        <h3 style="font-size: 18px; margin-bottom: 16px;">Consumer Pricing</h3>
+        <h3 style="font-size: 18px; margin-bottom: 16px;">Simple Pricing Plans</h3>
         <table class="deck-table">
           <thead>
-            <tr><th>Tier</th><th>India</th><th>US/UK</th></tr>
+            <tr><th>Plan</th><th>India</th><th>US / UK</th></tr>
           </thead>
           <tbody>
             <tr><td><strong style="color: #fff;">Free</strong></td><td>INR 0</td><td>$0</td></tr>
@@ -1254,46 +1743,40 @@
         </table>
       </div>
       <div>
-        <h3 style="font-size: 18px; margin-bottom: 16px;">Revenue Streams</h3>
+        <h3 style="font-size: 18px; margin-bottom: 16px;">How We Make Money</h3>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">Subscriptions (SaaS)</span>
-            <span class="tag tag-blue">~60% of revenue</span>
+            <span style="color: rgba(255,255,255,0.7);">Yearly Subscriptions</span>
+            <span class="tag tag-blue">~66% of income</span>
           </div>
         </div>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">Claim Assistance Fees</span>
-            <span class="tag tag-green">~15% of revenue</span>
+            <span style="color: rgba(255,255,255,0.7);">Claim Support Fees</span>
+            <span class="tag tag-green">~17% of income</span>
           </div>
         </div>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">B2B / Enterprise Licensing</span>
-            <span class="tag tag-purple">~15% of revenue</span>
-          </div>
-        </div>
-        <div class="feature-card" style="padding: 20px;">
-          <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">Physical Delivery + Notarization</span>
-            <span class="tag tag-orange">~10% of revenue</span>
+            <span style="color: rgba(255,255,255,0.7);">Bank &amp; Company Partnerships</span>
+            <span class="tag tag-purple">~17% of income</span>
           </div>
         </div>
       </div>
     </div>
     <div class="highlight-box" style="margin-top: 20px;">
-      <strong style="color: #60A5FA;">Key Insight:</strong> <span style="color: rgba(255,255,255,0.7);">Annual life verification creates <strong style="color:#fff;">natural retention</strong>. Claim assistance expands ARPU at the moment of highest need. B2B partnerships provide <strong style="color:#fff;">subsidized CAC</strong> and enterprise revenue.</span>
+      <strong style="color: #E2C48D;">Why It Works:</strong> <span style="color: rgba(255,255,255,0.7);">Yearly check ins keep users <strong style="color:#fff;">subscribed long term</strong>. Claim help adds extra revenue when needed most, and bank partners <strong style="color:#fff;">lower marketing costs</strong>.</span>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 17: FINANCIAL PROJECTIONS -->
+<!-- SLIDE 19: FINANCIAL PROJECTIONS -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-17">
+<div class="slide" id="slide-19">
   <div class="slide-content">
-    <div class="slide-label">Financial Projections</div>
-    <h2 class="slide-title" style="font-size: 38px;">Path to $100M+ ARR by Year 3</h2>
+    <div class="slide-label">Financial Plan</div>
+    <h2 class="slide-title" style="font-size: 38px;">Path to $100M+ Yearly Revenue by Year 3</h2>
     <div class="two-col" style="margin-top: 28px;">
       <div>
         <table class="deck-table">
@@ -1316,60 +1799,60 @@
               <td>15+ countries</td>
             </tr>
             <tr>
-              <td><strong style="color:#fff;">ARR</strong></td>
-              <td style="color: #60A5FA;"><strong>$5&ndash;8M</strong></td>
-              <td style="color: #A78BFA;"><strong>$25&ndash;40M</strong></td>
-              <td style="color: #34D399;"><strong>$80&ndash;120M</strong></td>
-              <td style="color: #FBBF24;"><strong>$300&ndash;500M</strong></td>
+              <td><strong style="color:#fff;">Yearly Revenue</strong></td>
+              <td style="color: #E2C48D;"><strong>$5M to $8M</strong></td>
+              <td style="color: #D9D2C3;"><strong>$25M to $40M</strong></td>
+              <td style="color: #9FD3B5;"><strong>$80M to $120M</strong></td>
+              <td style="color: #E2C48D;"><strong>$300M to $500M</strong></td>
             </tr>
             <tr>
-              <td><strong style="color:#fff;">B2B Partners</strong></td>
-              <td>2&ndash;3</td>
+              <td><strong style="color:#fff;">Bank &amp; Partners</strong></td>
+              <td>2 to 3</td>
               <td>10+</td>
               <td>25+</td>
               <td>100+</td>
             </tr>
             <tr>
-              <td><strong style="color:#fff;">Team</strong></td>
-              <td>25&ndash;40</td>
-              <td>80&ndash;120</td>
+              <td><strong style="color:#fff;">Team Size</strong></td>
+              <td>25 to 40</td>
+              <td>80 to 120</td>
               <td>200+</td>
               <td>400+</td>
             </tr>
           </tbody>
         </table>
-        <p style="margin-top: 16px; font-size: 13px; color: rgba(255,255,255,0.4);">Conservative estimates based on 60% free tier, 30% family, 10% premium/NRI mix</p>
+        <p style="margin-top: 16px; font-size: 13px; color: rgba(255,255,255,0.4);">Based on 60% Free, 30% Family, and 10% Premium or NRI plans</p>
       </div>
       <div>
-        <h3 style="font-size: 18px; margin-bottom: 16px;">Unit Economics (Target)</h3>
+        <h3 style="font-size: 18px; margin-bottom: 16px;">Per User Numbers</h3>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">Blended ARPU</span>
-            <strong style="color: #60A5FA;">$60&ndash;80/year</strong>
+            <span style="color: rgba(255,255,255,0.7);">Avg. Yearly Revenue / User</span>
+            <strong style="color: #E2C48D;">$60 to $80</strong>
           </div>
         </div>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">CAC (B2B2C channel)</span>
-            <strong style="color: #34D399;">$15&ndash;25</strong>
+            <span style="color: rgba(255,255,255,0.7);">Cost to Get a User (Partners)</span>
+            <strong style="color: #9FD3B5;">$15 to $25</strong>
           </div>
         </div>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">LTV (5-year retention)</span>
-            <strong style="color: #A78BFA;">$250&ndash;400</strong>
+            <span style="color: rgba(255,255,255,0.7);">5 Year Value Per User</span>
+            <strong style="color: #D9D2C3;">$250 to $400</strong>
           </div>
         </div>
         <div class="feature-card" style="padding: 20px; margin-bottom: 12px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">LTV/CAC Ratio</span>
-            <strong style="color: #FBBF24;">10&ndash;16x</strong>
+            <span style="color: rgba(255,255,255,0.7);">Return on User Cost</span>
+            <strong style="color: #E2C48D;">10x to 16x</strong>
           </div>
         </div>
         <div class="feature-card" style="padding: 20px;">
           <div style="display: flex; justify-content: space-between;">
-            <span style="color: rgba(255,255,255,0.7);">Gross Margin</span>
-            <strong style="color: #34D399;">75&ndash;85%</strong>
+            <span style="color: rgba(255,255,255,0.7);">Profit Margin</span>
+            <strong style="color: #9FD3B5;">75% to 85%</strong>
           </div>
         </div>
       </div>
@@ -1378,146 +1861,145 @@
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 18: MVP ROADMAP -->
+<!-- SLIDE 20: PRODUCT ROADMAP -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-18">
+<div class="slide" id="slide-20">
   <div class="slide-content scroll-content">
-    <div class="slide-label">Product Roadmap</div>
-    <h2 class="slide-title" style="font-size: 36px;">MVP-First Approach. Ship Fast. Iterate with Data.</h2>
+    <div class="slide-label">Product Plan</div>
+    <h2 class="slide-title" style="font-size: 36px;">Build Essential Features First. Grow Fast.</h2>
     <div class="three-col" style="margin-top: 24px;">
-      <div class="feature-card" style="border-color: rgba(239,68,68,0.3);">
-        <span class="tag tag-red" style="margin-bottom: 12px; display: inline-block;">P0  MUST HAVE (Month 1&ndash;3)</span>
+      <div class="feature-card" style="border-color: rgba(201,112,95,0.3);">
+        <span class="tag tag-red" style="margin-bottom: 12px; display: inline-block;">STAGE 1: MUST HAVE (Months 1 to 3)</span>
         <ul class="bullet-list" style="font-size: 13px;">
-          <li>End-to-end encrypted vault (upload, organize, tag)</li>
-          <li>Nominee onboarding  Aadhaar eKYC + video verification</li>
-          <li>Annual life-status verification (email + SMS)</li>
-          <li>Automated nominee notification after 3 failed checks</li>
-          <li>User dashboard &amp; activity logs</li>
-          <li>MFA + biometric login</li>
+          <li>Locked digital vault to upload and sort files</li>
+          <li>Nominee setup with Aadhaar ID and video check</li>
+          <li>Yearly safety check via email and SMS</li>
+          <li>Automatic nominee alert after 3 missed checks</li>
+          <li>Simple user dashboard and activity history</li>
+          <li>Two step and fingerprint login</li>
         </ul>
       </div>
-      <div class="feature-card" style="border-color: rgba(59,130,246,0.3);">
-        <span class="tag tag-blue" style="margin-bottom: 12px; display: inline-block;">P1  SHOULD HAVE (Month 3&ndash;9)</span>
+      <div class="feature-card" style="border-color: rgba(201,166,107,0.3);">
+        <span class="tag tag-blue" style="margin-bottom: 12px; display: inline-block;">STAGE 2: NEXT UP (Months 3 to 9)</span>
         <ul class="bullet-list" style="font-size: 13px;">
-          <li>Mobile app (Android priority in India)</li>
-          <li>Multi-language (Hindi + English for MVP)</li>
-          <li>Claim assistance  guided workflows</li>
-          <li>Family sharing (controlled view for trusted members)</li>
-          <li>B2B admin dashboard for partner banks</li>
-          <li>DigiLocker integration</li>
+          <li>Mobile app (starting with Android in India)</li>
+          <li>Hindi and English language support</li>
+          <li>Guided step by step claim help</li>
+          <li>Controlled sharing with trusted family members</li>
+          <li>Partner dashboard for banks</li>
+          <li>DigiLocker connection</li>
         </ul>
       </div>
-      <div class="feature-card" style="border-color: rgba(16,185,129,0.3);">
-        <span class="tag tag-green" style="margin-bottom: 12px; display: inline-block;">P2  NICE TO HAVE (Month 9&ndash;18)</span>
+      <div class="feature-card" style="border-color: rgba(111,184,146,0.3);">
+        <span class="tag tag-green" style="margin-bottom: 12px; display: inline-block;">STAGE 3: EXPANSION (Months 9 to 18)</span>
         <ul class="bullet-list green" style="font-size: 13px;">
-          <li>Physical document delivery + video handover</li>
-          <li>Digital will creation / partner integration</li>
-          <li>White-label API for enterprise</li>
-          <li>Blockchain document integrity</li>
-          <li>AI document categorization</li>
-          <li>Cross-border compliance (US, UK, UAE)</li>
+          <li>Digital will creation through legal partners</li>
+          <li>Ready made software tools for banks and insurers</li>
+          <li>Tamper proof file verification</li>
+          <li>Smart automatic file sorting</li>
+          <li>Legal setup for US, UK, and UAE</li>
         </ul>
       </div>
     </div>
     <div class="highlight-box" style="margin-top: 20px;">
-      <strong style="color: #60A5FA;">Tech Stack:</strong> <span style="color: rgba(255,255,255,0.7);">Zero-knowledge encryption | AWS India (data localization) | SOC 2 Type II + ISO 27001 | Aadhaar eKYC integration | Liveness detection for video verification | React Native (mobile) | Node.js/Python (backend)</span>
+      <strong style="color: #E2C48D;">Core Technology:</strong> <span style="color: rgba(255,255,255,0.7);">Private encryption | India cloud servers | Global security audits (SOC 2 &amp; ISO 27001) | Aadhaar ID &amp; live face check | Mobile &amp; web apps</span>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 19: MOAT & DEFENSIBILITY -->
+<!-- SLIDE 21: OUR ADVANTAGE -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-19">
+<div class="slide" id="slide-21">
   <div class="slide-content">
-    <div class="slide-label">Defensibility</div>
-    <h2 class="slide-title" style="font-size: 38px;">Five Layers of Competitive Moat</h2>
+    <div class="slide-label">Our Advantage</div>
+    <h2 class="slide-title" style="font-size: 38px;">Five Reasons Competitors Can't Copy Us</h2>
     <div class="stats-row" style="flex-wrap: wrap;">
       <div class="stat-card" style="flex: 1; min-width: 280px;">
         <div class="feature-icon icon-blue" style="margin-bottom: 12px;">1</div>
-        <h3 style="font-size: 16px; margin-bottom: 8px;">Feature Exclusivity</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">4 features no competitor has: video-verified nominees, physical delivery, claim assistance, multi-channel life verification. Patentable workflows.</p>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">3 Unique Features</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Video verified nominees, claim support, and multi channel checks.</p>
       </div>
       <div class="stat-card" style="flex: 1; min-width: 280px;">
         <div class="feature-icon icon-purple" style="margin-bottom: 12px;">2</div>
-        <h3 style="font-size: 16px; margin-bottom: 8px;">B2B Partnership Moats</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Bank and insurer integrations create high switching costs. Once embedded in financial institution workflow, competitors can't displace.</p>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Deep Bank Partnerships</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Once banks build Vaultomi into their customer accounts, replacing us is very hard.</p>
       </div>
       <div class="stat-card" style="flex: 1; min-width: 280px;">
         <div class="feature-icon icon-green" style="margin-bottom: 12px;">3</div>
-        <h3 style="font-size: 16px; margin-bottom: 8px;">Network Effects</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Family sharing creates household penetration. Every user onboards 2&ndash;4 nominees who become potential users. Viral within families.</p>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Natural Family Growth</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Every user adds 2 to 4 family nominees who see the value and often sign up too.</p>
       </div>
       <div class="stat-card" style="flex: 1; min-width: 280px;">
         <div class="feature-icon icon-orange" style="margin-bottom: 12px;">4</div>
-        <h3 style="font-size: 16px; margin-bottom: 8px;">Data &amp; Trust Gravity</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Once critical documents are stored, switching cost is extremely high. Users won't move life documents for a marginal feature improvement.</p>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">High Customer Loyalty</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Once a family stores important documents safely, they stay for years.</p>
       </div>
       <div class="stat-card" style="flex: 1; min-width: 280px;">
         <div class="feature-icon icon-cyan" style="margin-bottom: 12px;">5</div>
-        <h3 style="font-size: 16px; margin-bottom: 8px;">Regulatory Compliance</h3>
-        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Multi-jurisdiction compliance (DPDPA, RUFADAA, GDPR, DUAA) creates 12&ndash;18 month barrier for new entrants per market.</p>
+        <h3 style="font-size: 16px; margin-bottom: 8px;">Country Legal Approvals</h3>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.5);">Meeting privacy laws in India, US, UK, and EU takes rivals 12 to 18 months per market.</p>
       </div>
     </div>
   </div>
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 20: RISKS & MITIGATION -->
+<!-- SLIDE 22: RISKS & SAFEGUARDS -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-20">
+<div class="slide" id="slide-22">
   <div class="slide-content">
-    <div class="slide-label">Risk Management</div>
-    <h2 class="slide-title" style="font-size: 38px;">We've Mapped Every Risk. Here's How We Mitigate.</h2>
+    <div class="slide-label">Managing Risks</div>
+    <h2 class="slide-title" style="font-size: 38px;">Every Key Risk Has a Clear Safeguard</h2>
     <div class="two-col" style="margin-top: 28px;">
       <div>
         <table class="deck-table">
           <thead>
-            <tr><th>Risk</th><th>Severity</th><th>Mitigation</th></tr>
+            <tr><th>Risk</th><th>Level</th><th>How We Protect Against It</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong style="color: #fff;">Data Breach</strong></td>
+              <td><strong style="color: #fff;">Data Leak</strong></td>
               <td><span class="tag tag-red">Critical</span></td>
-              <td style="font-size: 12px;">Zero-knowledge encryption. SOC 2 + ISO 27001. Bug bounty. $10M+ cyber insurance</td>
+              <td style="font-size: 12px;">Private encryption, security audits, bug rewards, and $10M+ cyber insurance</td>
             </tr>
             <tr>
-              <td><strong style="color: #fff;">False Death Trigger</strong></td>
+              <td><strong style="color: #fff;">False Death Alert</strong></td>
               <td><span class="tag tag-red">Critical</span></td>
-              <td style="font-size: 12px;">3 attempts x 3 channels. 90-day grace. Death cert required. Video verification</td>
+              <td style="font-size: 12px;">3 checks across 3 channels, 90 day wait, death certificate, and video check</td>
             </tr>
             <tr>
-              <td><strong style="color: #fff;">Nominee vs. Heir Dispute</strong></td>
+              <td><strong style="color: #fff;">Family Disputes</strong></td>
               <td><span class="tag tag-orange">High</span></td>
-              <td style="font-size: 12px;">We're custodian, not arbiter. Dispute resolution clause. Court order compliance</td>
+              <td style="font-size: 12px;">We only hold files, we do not judge claims. We follow court orders.</td>
             </tr>
             <tr>
-              <td><strong style="color: #fff;">Fraud / Impersonation</strong></td>
+              <td><strong style="color: #fff;">Fake Claims / Fraud</strong></td>
               <td><span class="tag tag-orange">High</span></td>
-              <td style="font-size: 12px;">Aadhaar eKYC + liveness detection. Death cert cross-verification via government APIs</td>
+              <td style="font-size: 12px;">Aadhaar ID, live face check, and official government death record check</td>
             </tr>
             <tr>
-              <td><strong style="color: #fff;">Cultural Resistance</strong></td>
+              <td><strong style="color: #fff;">Discomfort About Death</strong></td>
               <td><span class="tag tag-orange">High</span></td>
-              <td style="font-size: 12px;">"Family protection" framing. Avoid death language. Trigger-based marketing</td>
+              <td style="font-size: 12px;">Focus on "family protection" instead of death. Reach people at key life moments.</td>
             </tr>
             <tr>
-              <td><strong style="color: #fff;">Regulatory Change</strong></td>
+              <td><strong style="color: #fff;">Law Changes</strong></td>
               <td><span class="tag tag-blue">Medium</span></td>
-              <td style="font-size: 12px;">Retained counsel per jurisdiction. Flexible compliance architecture. Advisory board</td>
+              <td style="font-size: 12px;">Local legal advisors in every country and flexible system design</td>
             </tr>
           </tbody>
         </table>
       </div>
       <div>
         <div class="highlight-box green">
-          <h3 style="font-size: 16px; margin-bottom: 12px; color: #34D399;">Why Risk is Manageable</h3>
+          <h3 style="font-size: 16px; margin-bottom: 12px; color: #9FD3B5;">Why Risks Stay Low</h3>
           <ul class="bullet-list green" style="font-size: 13px;">
-            <li><strong>Zero-knowledge architecture</strong> means even we can't read user data  breach impact minimized</li>
-            <li><strong>Multi-layer verification</strong> makes false triggers nearly impossible</li>
-            <li><strong>Legal positioning as custodian</strong> (not executor) limits dispute liability</li>
-            <li><strong>India's DPDPA</strong> provides strongest legal framework for this model globally</li>
-            <li><strong>B2B partnerships</strong> with banks/insurers add institutional trust layer</li>
+            <li><strong>Private encryption</strong> means even Vaultomi cannot read user files</li>
+            <li><strong>Multiple checks</strong> make accidental release nearly impossible</li>
+            <li><strong>Clear legal role</strong> as a file holder keeps us out of family disputes</li>
+            <li><strong>India's new privacy law</strong> directly supports our nominee model</li>
+            <li><strong>Bank and insurer partners</strong> add strong public trust</li>
           </ul>
         </div>
       </div>
@@ -1526,51 +2008,50 @@
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 21: THE ASK -->
+<!-- SLIDE 23: THE ASK -->
 <!-- ============================================================ -->
-<div class="slide" id="slide-21">
+<div class="slide" id="slide-23">
   <div class="cover-bg"></div>
   <div class="slide-content">
     <div class="slide-label">The Ask</div>
-    <h2 class="slide-title" style="font-size: 44px;">Raising $10&ndash;15M Series A</h2>
-    <p class="slide-subtitle" style="margin-bottom: 36px;">To build the world's first Posthumous Asset Resolution Platform, starting with India.</p>
+    <h2 class="slide-title" style="font-size: 44px;">Raising $10M to $15M Series A</h2>
+    <p class="slide-subtitle" style="margin-bottom: 20px;">To build the world's first complete family document and asset handover platform, starting in India.</p>
     <div class="four-col">
-      <div class="feature-card" style="text-align: center; border-color: rgba(59,130,246,0.3);">
+      <div class="feature-card" style="padding: 18px 20px; text-align: center; border-color: rgba(201,166,107,0.3);">
         <div class="stat-number" style="font-size: 28px;">40%</div>
-        <div class="stat-label" style="font-size: 13px;">Product &amp; Engineering<br>Core platform, mobile apps, security certifications, AI features</div>
+        <div class="stat-label" style="font-size: 13px;">Product &amp; Engineering<br>Core vault, mobile apps, security audits, smart features</div>
       </div>
-      <div class="feature-card" style="text-align: center; border-color: rgba(139,92,246,0.3);">
+      <div class="feature-card" style="padding: 18px 20px; text-align: center; border-color: rgba(168,159,142,0.3);">
         <div class="stat-number purple" style="font-size: 28px;">25%</div>
-        <div class="stat-label" style="font-size: 13px;">Growth &amp; Marketing<br>Digital campaigns, influencer partnerships, content, SEO</div>
+        <div class="stat-label" style="font-size: 13px;">Growth &amp; Marketing<br>Online ads, creator partnerships, articles, videos</div>
       </div>
-      <div class="feature-card" style="text-align: center; border-color: rgba(16,185,129,0.3);">
+      <div class="feature-card" style="padding: 18px 20px; text-align: center; border-color: rgba(111,184,146,0.3);">
         <div class="stat-number green" style="font-size: 28px;">20%</div>
-        <div class="stat-label" style="font-size: 13px;">B2B Partnerships<br>Bank/insurer integration, enterprise sales, agent network</div>
+        <div class="stat-label" style="font-size: 13px;">Bank &amp; B2B Partners<br>Bank and insurer setups, sales team, local agents</div>
       </div>
-      <div class="feature-card" style="text-align: center; border-color: rgba(245,158,11,0.3);">
-        <div class="stat-number" style="font-size: 28px; background: linear-gradient(135deg, #F59E0B, #EF4444); -webkit-background-clip: text; background-clip: text;">15%</div>
-        <div class="stat-label" style="font-size: 13px;">Compliance &amp; Operations<br>Legal, SOC 2, ISO 27001, physical delivery infrastructure</div>
+      <div class="feature-card" style="padding: 18px 20px; text-align: center; border-color: rgba(201,166,107,0.3);">
+        <div class="stat-number" style="font-size: 28px; background: linear-gradient(135deg, #C9A66B, #C9705F); -webkit-background-clip: text; background-clip: text;">15%</div>
+        <div class="stat-label" style="font-size: 13px;">Legal &amp; Operations<br>Country legal compliance, audits, local support agents</div>
       </div>
     </div>
-    <div class="two-col" style="margin-top: 32px;">
-      <div class="highlight-box">
-        <h3 style="font-size: 16px; margin-bottom: 12px; color: #60A5FA;">18-Month Milestones</h3>
+    <div class="two-col" style="margin-top: 20px; gap: 24px;">
+      <div class="highlight-box" style="margin-top: 0; padding: 18px 22px;">
+        <h3 style="font-size: 16px; margin-bottom: 12px; color: #E2C48D;">18 Month Goals</h3>
         <ul class="bullet-list" style="font-size: 13px;">
-          <li><strong>500K+ users</strong> across India, US, UK</li>
-          <li><strong>$20M+ ARR</strong></li>
-          <li><strong>10+ B2B partners</strong> (banks, insurers, wealth managers)</li>
-          <li><strong>Physical delivery live</strong> in India and UK</li>
-          <li><strong>Series B ready</strong> at $30&ndash;60M</li>
+          <li><strong>500K+ users</strong> across India, US, and UK</li>
+          <li><strong>$20M+ yearly revenue</strong></li>
+          <li><strong>10+ major partners</strong> (banks, insurers, wealth advisors)</li>
+          <li><strong>Ready for Series B</strong> at $30M to $60M</li>
         </ul>
       </div>
-      <div class="highlight-box green">
-        <h3 style="font-size: 16px; margin-bottom: 12px; color: #34D399;">Why Now?</h3>
+      <div class="highlight-box green" style="margin-top: 0; padding: 18px 22px;">
+        <h3 style="font-size: 16px; margin-bottom: 12px; color: #9FD3B5;">Why Now?</h3>
         <ul class="bullet-list green" style="font-size: 13px;">
-          <li><strong>DPDPA 2023 + Rules 2025</strong> just created the legal framework</li>
-          <li><strong>"Your Money, Your Right"</strong> campaign is driving public awareness</li>
-          <li><strong>$105T Great Wealth Transfer</strong> is accelerating</li>
-          <li><strong>Estate tax exemption halving</strong> in 2026 (US) creates urgency</li>
-          <li><strong>Zero competition</strong> with our full feature stack</li>
+          <li><strong>India's new privacy law</strong> just made digital nominees official</li>
+          <li><strong>Government unclaimed money drives</strong> are raising public awareness</li>
+          <li><strong>$105T wealth transfer</strong> is picking up speed</li>
+          <li><strong>US inheritance tax rules</strong> tighten in 2026, adding urgency</li>
+          <li><strong>Zero competitors</strong> offer our complete set of features</li>
         </ul>
       </div>
     </div>
@@ -1578,39 +2059,39 @@
 </div>
 
 <!-- ============================================================ -->
-<!-- SLIDE 22: CLOSING -->
+<!-- SLIDE 24: CLOSING -->
 <!-- ============================================================ -->
-<div class="slide section-divider" id="slide-22">
+<div class="slide section-divider" id="slide-24">
   <div class="cover-bg"></div>
+  <div class="vault-rings" style="right: auto; left: 50%; transform: translate(-50%, -50%); opacity: 0.7;"></div>
   <div class="slide-content" style="text-align: center;">
-    <h1 class="slide-title" style="font-size: 52px; max-width: 100%; text-align: center;">
-      Secure<span style="background: var(--gradient1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Vault</span>
-    </h1>
-    <p class="slide-subtitle" style="max-width: 700px; margin: 16px auto 0; font-size: 22px; text-align: center;">
+    <div class="slide-label">Thank You</div>
+    <h1 class="cover-title" style="font-size: 96px; text-align: center;">Vault<em>omi</em></h1>
+    <p class="cover-lede" style="margin: 0 auto; text-align: center; font-size: 28px;">
       Protecting what matters most.<br>
-      <span style="color: rgba(255,255,255,0.4);">So your family never has to search for what's rightfully theirs.</span>
+      <span>So your family never has to search for what is rightfully theirs.</span>
     </p>
-    <div style="margin-top: 48px; display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;">
-      <div style="text-align: center;">
-        <div class="stat-number" style="font-size: 32px;">$200B+</div>
-        <div class="stat-label">Unclaimed globally</div>
+    <div class="closing-stats">
+      <div>
+        <div class="stat-number" style="font-size: 34px;">$200B+</div>
+        <div class="stat-label">Unclaimed worldwide</div>
       </div>
-      <div style="text-align: center;">
-        <div class="stat-number purple" style="font-size: 32px;">$23B</div>
+      <div>
+        <div class="stat-number" style="font-size: 34px;">$23B</div>
         <div class="stat-label">Market today</div>
       </div>
-      <div style="text-align: center;">
-        <div class="stat-number green" style="font-size: 32px;">4 Unique</div>
-        <div class="stat-label">Features no one else has</div>
+      <div>
+        <div class="stat-number" style="font-size: 34px;">3 Unique</div>
+        <div class="stat-label">Features nobody else has</div>
       </div>
-      <div style="text-align: center;">
-        <div class="stat-number cyan" style="font-size: 32px;">$10&ndash;15M</div>
+      <div>
+        <div class="stat-number" style="font-size: 34px;">$10M&ndash;$15M</div>
         <div class="stat-label">Series A raise</div>
       </div>
     </div>
-    <div style="margin-top: 56px;">
-      <p style="font-size: 18px; color: rgba(255,255,255,0.7);">Let's build the safety net every family deserves.</p>
-      <p style="margin-top: 16px; font-size: 14px; color: rgba(255,255,255,0.3);">contact@vaultomi.com &nbsp;|&nbsp; vaultomi.com &nbsp;|&nbsp; Confidential  April 2026</p>
+    <div style="margin-top: 44px;">
+      <p style="font-family: var(--serif); font-weight: 300; font-size: 22px; color: var(--ivory);">Let&rsquo;s build the safety net every family deserves.</p>
+      <p style="margin-top: 14px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ivory-3);">contact@vaultomi.com &nbsp;&middot;&nbsp; vaultomi.com &nbsp;&middot;&nbsp; Confidential &nbsp;&middot;&nbsp; December 2026</p>
     </div>
   </div>
 </div>
@@ -1626,7 +2107,7 @@
 
 <script>
   let currentSlide = 1;
-  const totalSlides = 22;
+  const totalSlides = 24;
 
   function showSlide(n) {
     if (n < 1 || n > totalSlides) return;
@@ -1635,7 +2116,8 @@
     if (target) {
       target.classList.add('active');
       currentSlide = n;
-      document.getElementById('slideCounter').textContent = n + ' / ' + totalSlides;
+      const pad = x => String(x).padStart(2, '0');
+      document.getElementById('slideCounter').innerHTML = '<b>' + pad(n) + '</b> / ' + pad(totalSlides);
       document.getElementById('progressBar').style.width = ((n / totalSlides) * 100) + '%';
     }
   }
